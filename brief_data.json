@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22 09:26 HKT",
+  "updatedAt": "2026-12-22 11:44 HKT",
   "usSessionDate": "2026-12-22",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-22 09:26 HKT）：標普 500 報 7,349.16（+0.66%）、道指報 49,799.83（+0.45%）、納指報 25,017.28（+0.52%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-22 11:44 HKT）：標普 500 報 7,349.16（+0.66%）、道指報 49,799.83（+0.45%）、納指報 25,017.28（+0.52%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -90,24 +90,24 @@
   "asiaIndices": [
     {
       "name": "恒生指數 HSI",
-      "price": "22,214.80",
-      "pct": "+0.95%",
+      "price": "22,308.76",
+      "pct": "+0.42%",
       "dir": "up",
-      "note": "+208.16 點"
+      "note": "+93.96 點"
     },
     {
       "name": "日經 225",
-      "price": "61,305.45",
-      "pct": "+1.36%",
+      "price": "61,489.32",
+      "pct": "+0.08%",
       "dir": "up",
-      "note": "+823.10 點"
+      "note": "+50.56 點"
     },
     {
       "name": "韓國 KOSPI",
-      "price": "5,194.65",
-      "pct": "+0.86%",
-      "dir": "up",
-      "note": "+44.17 點"
+      "price": "5,202.28",
+      "pct": "-1.66%",
+      "dir": "down",
+      "note": "-88.06 點"
     },
     {
       "name": "歐洲 STOXX 600",
@@ -194,57 +194,57 @@
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.21",
-      "pct": "-0.08%",
-      "dir": "down",
+      "level": "106.28",
+      "pct": "+0.11%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0697",
-      "pct": "+0.15%",
+      "level": "1.0687",
+      "pct": "+0.06%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "161.68",
-      "pct": "-0.01%",
-      "dir": "down",
+      "level": "161.72",
+      "pct": "+0.02%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,625.30",
-      "pct": "-1.43%",
-      "dir": "down",
+      "level": "$3,637.00",
+      "pct": "+0.03%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$41.95",
-      "pct": "-1.85%",
-      "dir": "down",
+      "level": "$42.15",
+      "pct": "+0.54%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.48",
-      "pct": "+1.89%",
+      "level": "$5.49",
+      "pct": "+1.43%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$81.68",
-      "pct": "+0.53%",
-      "dir": "up",
+      "level": "$81.39",
+      "pct": "-0.67%",
+      "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$88.66",
-      "pct": "-1.51%",
+      "level": "$88.42",
+      "pct": "-2.42%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -252,111 +252,21 @@
   "news": [
     {
       "id": "rss-1",
-      "category": "聯儲局與債息",
+      "category": "美股焦點",
       "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-22 08:12 HKT",
-      "title": "美聯儲暫緩上調摩根大通和美國銀行附加資本要求美股US Stocks Quote - 外圍新聞內容Golbal News Content - AAstocks",
-      "summary": "美聯儲暫緩上調摩根大通和美國銀行附加資本要求美股US Stocks Quote - 外圍新聞內容Golbal News Content AAstocks",
-      "detail": "美聯儲暫緩上調摩根大通和美國銀行附加資本要求美股US Stocks Quote - 外圍新聞內容Golbal News Content AAstocks",
+      "time": "2026-12-22 10:59 HKT",
+      "title": "摩根士丹利策略師看好美股 認為標普500指數強勁上漲路徑清晰 - Yahoo 財經",
+      "summary": "摩根士丹利策略師看好美股 認為標普500指數強勁上漲路徑清晰 Yahoo 財經",
+      "detail": "摩根士丹利策略師看好美股 認為標普500指數強勁上漲路徑清晰 Yahoo 財經",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-2",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-21 22:52 HKT",
-      "title": "美股初段靠穩 - 香港電台新聞網",
-      "summary": "美股初段靠穩 香港電台新聞網",
-      "detail": "美股初段靠穩 香港電台新聞網",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-3",
-      "category": "聯儲局與債息",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "down",
-      "time": "2026-12-22 07:00 HKT",
-      "title": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化 - 香港01",
-      "summary": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化 香港01",
-      "detail": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化 香港01",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-4",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-22 05:26 HKT",
-      "title": "美股走勢丨道指收市升225點 挑戰5萬關 - 信報網站",
-      "summary": "美股走勢丨道指收市升225點 挑戰5萬關 信報網站",
-      "detail": "美股走勢丨道指收市升225點 挑戰5萬關 信報網站",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-5",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-22 06:36 HKT",
-      "title": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅 - Yahoo股市",
-      "summary": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅 Yahoo股市",
-      "detail": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅 Yahoo股市",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-6",
-      "category": "聯儲局與債息",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "down",
-      "time": "2026-12-22 06:36 HKT",
-      "title": "市場預期美聯儲加息推高美債息率 金價跌至近三周低位 - TVB",
-      "summary": "市場預期美聯儲加息推高美債息率 金價跌至近三周低位 TVB",
-      "detail": "市場預期美聯儲加息推高美債息率 金價跌至近三周低位 TVB",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-7",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-22 07:52 HKT",
-      "title": "AI相關股重拾升勢，美股上漲 - 华尔街日报中文网",
-      "summary": "AI相關股重拾升勢，美股上漲 华尔街日报中文网",
-      "detail": "AI相關股重拾升勢，美股上漲 华尔街日报中文网",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-8",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -371,7 +281,112 @@
       "tickers": "MACRO · US"
     },
     {
+      "id": "rss-3",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 10:04 HKT",
+      "title": "Evercore ISI：標普500指數到2027年底可望升至7900點美股US Stocks Quote - 外圍新聞內容Golbal News Content - AAstocks",
+      "summary": "Evercore ISI：標普500指數到2027年底可望升至7900點美股US Stocks Quote - 外圍新聞內容Golbal News Content AAstocks",
+      "detail": "Evercore ISI：標普500指數到2027年底可望升至7900點美股US Stocks Quote - 外圍新聞內容Golbal News Content AAstocks",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-4",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "down",
+      "time": "2026-12-22 07:00 HKT",
+      "title": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化 - 香港01",
+      "summary": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化 香港01",
+      "detail": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化 香港01",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-5",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 05:26 HKT",
+      "title": "美股走勢丨道指收市升225點 挑戰5萬關 - 信報網站",
+      "summary": "美股走勢丨道指收市升225點 挑戰5萬關 信報網站",
+      "detail": "美股走勢丨道指收市升225點 挑戰5萬關 信報網站",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-6",
+      "category": "亞太與港股",
+      "impact": "中衝擊",
+      "impactType": "soft",
+      "sentiment": "亞太資金動向",
+      "sentDir": "up",
+      "time": "2026-12-22 08:38 HKT",
+      "title": "開市焦點｜美股四連升 港股料輕微高開 - TVB",
+      "summary": "開市焦點｜美股四連升 港股料輕微高開 TVB",
+      "detail": "開市焦點｜美股四連升 港股料輕微高開 TVB",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-7",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-21 22:52 HKT",
+      "title": "美股初段靠穩 - 香港電台新聞網",
+      "summary": "美股初段靠穩 香港電台新聞網",
+      "detail": "美股初段靠穩 香港電台新聞網",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-8",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-22 08:12 HKT",
+      "title": "美聯儲暫緩上調摩根大通和美國銀行附加資本要求美股US Stocks Quote - 外圍新聞內容Golbal News Content - AAstocks",
+      "summary": "美聯儲暫緩上調摩根大通和美國銀行附加資本要求美股US Stocks Quote - 外圍新聞內容Golbal News Content AAstocks",
+      "detail": "美聯儲暫緩上調摩根大通和美國銀行附加資本要求美股US Stocks Quote - 外圍新聞內容Golbal News Content AAstocks",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
       "id": "rss-9",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-22 09:14 HKT",
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+      "detail": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "CNBC Markets",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-10",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -386,7 +401,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-10",
+      "id": "rss-11",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -401,7 +416,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-11",
+      "id": "rss-12",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -411,21 +426,6 @@
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
       "detail": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "CNBC Markets",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-12",
-      "category": "科技與晶片",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "留意板塊波動",
-      "sentDir": "down",
-      "time": "2026-12-19 06:43 HKT",
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "detail": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "CNBC Markets",
       "tickers": "MACRO · US"
