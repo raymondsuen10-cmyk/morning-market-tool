@@ -1,0 +1,444 @@
+{
+  "updatedAt": "2026-12-22 09:08 HKT",
+  "usSessionDate": "2026-12-22",
+  "sourceMode": "即時連線更新",
+  "execSummary": "自動更新（2026-12-22 09:08 HKT）：標普 500 報 7,349.16（+0.66%）、道指報 49,799.83（+0.45%）、納指報 25,017.28（+0.52%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "usIndices": [
+    {
+      "symbol": "SPX",
+      "name": "標普 500",
+      "price": "7,349.16",
+      "change": "+47.83",
+      "pct": "+0.66%",
+      "dir": "up",
+      "note": "即時抓自 Yahoo Finance",
+      "invertGood": false
+    },
+    {
+      "symbol": "DJI",
+      "name": "道瓊斯指數",
+      "price": "49,799.83",
+      "change": "+225.20",
+      "pct": "+0.45%",
+      "dir": "up",
+      "note": "即時抓自 Yahoo Finance",
+      "invertGood": false
+    },
+    {
+      "symbol": "IXIC",
+      "name": "納斯達克綜合",
+      "price": "25,017.28",
+      "change": "+129.10",
+      "pct": "+0.52%",
+      "dir": "up",
+      "note": "即時抓自 Yahoo Finance",
+      "invertGood": false
+    },
+    {
+      "symbol": "RUT",
+      "name": "羅素 2000",
+      "price": "2,695.66",
+      "change": "+8.49",
+      "pct": "+0.32%",
+      "dir": "up",
+      "note": "即時抓自 Yahoo Finance",
+      "invertGood": false
+    },
+    {
+      "symbol": "SOX",
+      "name": "費城半導體",
+      "price": "10,125.62",
+      "change": "-68.79",
+      "pct": "-0.67%",
+      "dir": "down",
+      "note": "即時抓自 Yahoo Finance",
+      "invertGood": false
+    },
+    {
+      "symbol": "VIX",
+      "name": "VIX 恐慌指數",
+      "price": "17.00",
+      "change": "-0.39",
+      "pct": "-2.24%",
+      "dir": "down",
+      "note": "即時抓自 Yahoo Finance",
+      "invertGood": true
+    }
+  ],
+  "yieldCurve": [
+    {
+      "tenor": "3M",
+      "value": 4.3,
+      "delta": "+1"
+    },
+    {
+      "tenor": "5Y",
+      "value": 4.85,
+      "delta": "+4"
+    },
+    {
+      "tenor": "10Y",
+      "value": 5.01,
+      "delta": "+3"
+    },
+    {
+      "tenor": "30Y",
+      "value": 5.4,
+      "delta": "+3"
+    }
+  ],
+  "asiaIndices": [
+    {
+      "name": "恒生指數 HSI",
+      "price": "22,214.80",
+      "pct": "+0.95%",
+      "dir": "up",
+      "note": "+208.16 點"
+    },
+    {
+      "name": "日經 225",
+      "price": "61,232.92",
+      "pct": "+1.24%",
+      "dir": "up",
+      "note": "+750.57 點"
+    },
+    {
+      "name": "韓國 KOSPI",
+      "price": "5,211.37",
+      "pct": "+1.18%",
+      "dir": "up",
+      "note": "+60.89 點"
+    },
+    {
+      "name": "歐洲 STOXX 600",
+      "price": "647.10",
+      "pct": "+0.52%",
+      "dir": "up",
+      "note": "+3.37 點"
+    }
+  ],
+  "gainers": [
+    {
+      "ticker": "BA",
+      "name": "波音 Boeing",
+      "price": "$161.18",
+      "pct": "+3.10%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "price": "$290.16",
+      "pct": "+2.72%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "price": "$63.07",
+      "pct": "+2.50%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "博通 Broadcom",
+      "price": "$399.79",
+      "pct": "+2.24%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "亞馬遜 Amazon",
+      "price": "$269.62",
+      "pct": "+1.98%",
+      "reason": "Yahoo Finance 單日變動"
+    }
+  ],
+  "losers": [
+    {
+      "ticker": "AMAT",
+      "name": "應用材料 AMAT",
+      "price": "$317.75",
+      "pct": "-3.20%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
+      "ticker": "LRCX",
+      "name": "科林研發 LRCX",
+      "price": "$191.13",
+      "pct": "-3.07%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
+      "ticker": "QCOM",
+      "name": "高通 Qualcomm",
+      "price": "$165.15",
+      "pct": "-2.19%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "price": "$504.94",
+      "pct": "-1.54%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "price": "$391.54",
+      "pct": "-0.46%",
+      "reason": "Yahoo Finance 單日變動"
+    }
+  ],
+  "crossAssets": [
+    {
+      "name": "美元指數 (DXY)",
+      "level": "106.15",
+      "pct": "-0.13%",
+      "dir": "down",
+      "note": "Yahoo Finance 最新報價"
+    },
+    {
+      "name": "歐元 / 美元",
+      "level": "1.0699",
+      "pct": "+0.17%",
+      "dir": "up",
+      "note": "Yahoo Finance 最新報價"
+    },
+    {
+      "name": "美元 / 日圓",
+      "level": "161.70",
+      "pct": "+0.01%",
+      "dir": "up",
+      "note": "Yahoo Finance 最新報價"
+    },
+    {
+      "name": "紐約期金",
+      "level": "$3,631.80",
+      "pct": "-1.25%",
+      "dir": "down",
+      "note": "Yahoo Finance 最新報價"
+    },
+    {
+      "name": "現貨白銀",
+      "level": "$42.30",
+      "pct": "-1.03%",
+      "dir": "down",
+      "note": "Yahoo Finance 最新報價"
+    },
+    {
+      "name": "紐約期銅",
+      "level": "$5.49",
+      "pct": "+2.01%",
+      "dir": "up",
+      "note": "Yahoo Finance 最新報價"
+    },
+    {
+      "name": "WTI 原油",
+      "level": "$81.71",
+      "pct": "+0.57%",
+      "dir": "up",
+      "note": "Yahoo Finance 最新報價"
+    },
+    {
+      "name": "布蘭特原油",
+      "level": "$88.68",
+      "pct": "-1.49%",
+      "dir": "down",
+      "note": "Yahoo Finance 最新報價"
+    }
+  ],
+  "news": [
+    {
+      "id": "rss-1",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-21 22:52 HKT",
+      "title": "美股初段靠穩 - 香港電台新聞網",
+      "summary": "美股初段靠穩 香港電台新聞網",
+      "detail": "美股初段靠穩 香港電台新聞網",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-2",
+      "category": "科技與晶片",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "留意板塊波動",
+      "sentDir": "up",
+      "time": "2026-12-22 09:00 HKT",
+      "title": "大摩Wilson：美股修正告終！ 2027年底標普500上看8,700點 首選AI與半導體股 - AAstocks",
+      "summary": "大摩Wilson：美股修正告終！ 2027年底標普500上看8,700點 首選AI與半導體股 AAstocks",
+      "detail": "大摩Wilson：美股修正告終！ 2027年底標普500上看8,700點 首選AI與半導體股 AAstocks",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-3",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "down",
+      "time": "2026-12-22 07:00 HKT",
+      "title": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化 - 香港01",
+      "summary": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化 香港01",
+      "detail": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化 香港01",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-4",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 06:36 HKT",
+      "title": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅 - Yahoo股市",
+      "summary": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅 Yahoo股市",
+      "detail": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅 Yahoo股市",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-5",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 05:26 HKT",
+      "title": "美股走勢丨道指收市升225點 挑戰5萬關 - 信報網站",
+      "summary": "美股走勢丨道指收市升225點 挑戰5萬關 信報網站",
+      "detail": "美股走勢丨道指收市升225點 挑戰5萬關 信報網站",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-6",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "down",
+      "time": "2026-12-22 06:36 HKT",
+      "title": "市場預期美聯儲加息推高美債息率 金價跌至近三周低位 - TVB",
+      "summary": "市場預期美聯儲加息推高美債息率 金價跌至近三周低位 TVB",
+      "detail": "市場預期美聯儲加息推高美債息率 金價跌至近三周低位 TVB",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-7",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 07:52 HKT",
+      "title": "AI相關股重拾升勢，美股上漲 - 华尔街日报中文网",
+      "summary": "AI相關股重拾升勢，美股上漲 华尔街日报中文网",
+      "detail": "AI相關股重拾升勢，美股上漲 华尔街日报中文网",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-8",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 05:53 HKT",
+      "title": "美股連升4日 道指高收225點 納指重上25000點 - 香港電台新聞網",
+      "summary": "美股連升4日 道指高收225點 納指重上25000點 香港電台新聞網",
+      "detail": "美股連升4日 道指高收225點 納指重上25000點 香港電台新聞網",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-9",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 05:47 HKT",
+      "title": "Christmas tree indicator points to cautious consumer spending",
+      "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+      "detail": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "CNBC Markets",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-10",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 05:05 HKT",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "detail": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "CNBC Markets",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-11",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-19 12:28 HKT",
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+      "detail": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "CNBC Markets",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-12",
+      "category": "科技與晶片",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "留意板塊波動",
+      "sentDir": "down",
+      "time": "2026-12-19 06:43 HKT",
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "detail": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "CNBC Markets",
+      "tickers": "MACRO · US"
+    }
+  ],
+  "calendar": [
+    {
+      "day": "自動更新提醒",
+      "timeHKT": "每 3 小時整點",
+      "timeET": "00/03/06/09/12/15/18/21 HKT",
+      "event": "本機 RSS 與 Yahoo Finance 自動同步",
+      "impact": "提示",
+      "detail": "建議搭配 `brief_data.json` 及本工具介面定時檢視最新經濟數據與美股動態。"
+    }
+  ]
+}

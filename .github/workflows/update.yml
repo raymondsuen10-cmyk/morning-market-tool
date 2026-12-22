@@ -1,0 +1,35 @@
+name: Update Global Morning Brief Every 3 Hours
+
+on:
+  schedule:
+    # 對齊香港時間 (UTC+8)：00:00, 03:00, 06:00, 09:00, 12:00, 15:00, 18:00, 21:00 HKT
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-brief:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest market data and news
+        run: python3 update_brief.py --once
+
+      - name: Commit updated brief_data.json
+        run: |
+          if [ -n "$(git status --porcelain brief_data.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add brief_data.json
+            git commit -m "chore: auto-update market brief ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi

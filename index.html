@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="環球晨報" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="./apple-touch-icon.png" />
+  <title>環球晨早財經快報 · 美股升跌重點</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    /* Standalone iPhone Safari / GitHub Pages light & dark tokens */
+    :root {
+      color-scheme: light dark;
+      --background: #f8fafc;
+      --content: #ffffff;
+      --card: #ffffff;
+      --sidebar: #f1f5f9;
+      --card-border: #e2e8f0;
+      --border: #e2e8f0;
+      --foreground: #0f172a;
+      --muted-foreground: #475569;
+      --placeholder: #64748b;
+      --code-foreground: #0f172a;
+      --primary: #2563eb;
+      --primary-foreground: #ffffff;
+      --secondary: #e2e8f0;
+      --secondary-foreground: #0f172a;
+      --accent: #0ea5e9;
+      --link: #2563eb;
+      --success: #15803d;
+      --warning: #b45309;
+      --error: #dc2626;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #0b1220;
+        --content: #0f172a;
+        --card: #111b2e;
+        --sidebar: #0f172a;
+        --card-border: #1e293b;
+        --border: #1e293b;
+        --foreground: #f1f5f9;
+        --muted-foreground: #94a3b8;
+        --placeholder: #64748b;
+        --code-foreground: #e2e8f0;
+        --primary: #60a5fa;
+        --primary-foreground: #0b1220;
+        --secondary: #1e293b;
+        --secondary-foreground: #f1f5f9;
+        --accent: #38bdf8;
+        --link: #60a5fa;
+        --success: #4ade80;
+        --warning: #fbbf24;
+        --error: #f87171;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang HK", "Noto Sans TC", "Helvetica Neue", sans-serif;
+      padding-top: env(safe-area-inset-top);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Market directional tones driven dynamically by convention toggle (US vs HK) */
+    body[data-scheme="us"] {
+      --mkt-up: var(--success);
+      --mkt-down: var(--error);
+    }
+    body[data-scheme="hk"] {
+      --mkt-up: var(--error);
+      --mkt-down: var(--success);
+    }
+    .mkt-up-text { color: var(--mkt-up); }
+    .mkt-down-text { color: var(--mkt-down); }
+    .mkt-up-bg {
+      background-color: color-mix(in srgb, var(--mkt-up) 13%, transparent);
+      color: var(--mkt-up);
+    }
+    .mkt-down-bg {
+      background-color: color-mix(in srgb, var(--mkt-down) 13%, transparent);
+      color: var(--mkt-down);
+    }
+    .soft-badge {
+      background-color: color-mix(in srgb, var(--primary) 11%, transparent);
+      color: var(--primary);
+    }
+    .warn-badge {
+      background-color: color-mix(in srgb, var(--warning) 14%, transparent);
+      color: var(--warning);
+    }
+    .neutral-badge {
+      background-color: color-mix(in srgb, var(--muted-foreground) 12%, transparent);
+      color: var(--muted-foreground);
+    }
+    .progress-track {
+      background-color: color-mix(in srgb, var(--muted-foreground) 16%, transparent);
+    }
+    .card-hover {
+      transition: border-color 160ms ease, transform 160ms ease, background-color 160ms ease;
+    }
+    .card-hover:hover {
+      border-color: color-mix(in srgb, var(--primary) 45%, var(--border));
+    }
+    .tab-active {
+      color: var(--foreground);
+      border-bottom: 2px solid var(--primary);
+      font-weight: 600;
+    }
+    .tab-idle {
+      color: var(--muted-foreground);
+      border-bottom: 2px solid transparent;
+    }
+    .tab-idle:hover {
+      color: var(--foreground);
+    }
+    .chip-active {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .chip-idle {
+      background-color: var(--card);
+      color: var(--muted-foreground);
+      border-color: var(--border);
+    }
+    .chip-idle:hover {
+      color: var(--foreground);
+      border-color: color-mix(in srgb, var(--foreground) 28%, var(--border));
+    }
+    @keyframes subtleFade {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in { animation: subtleFade 220ms ease-out; }
+    .drawer-backdrop {
+      background-color: rgba(0, 0, 0, 0.45);
+    }
+    .spin-once {
+      animation: spin 650ms linear;
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body data-scheme="us" class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen">
+  <div class="max-w-6xl mx-auto px-3 sm:px-5 lg:px-6 py-4 sm:py-6 space-y-5">
+
+    <!-- Header -->
+    <header class="border-b border-[var(--border)] pb-4 space-y-3">
+      <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3">
+        <div class="min-w-0 space-y-1">
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <button id="edition-badge" type="button" data-goto="settings" class="goto-btn inline-flex items-center gap-1.5 px-2 py-0.5 rounded font-medium soft-badge cursor-pointer hover:opacity-85 transition-opacity" title="查看每 3 小時更新時段表">
+              09:00 港股開市前版
+            </button>
+            <button id="sync-status" type="button" data-goto="settings" class="goto-btn inline-flex items-center gap-1.5 px-2 py-0.5 rounded neutral-badge tabular-nums cursor-pointer hover:opacity-85 transition-opacity" title="查看更新紀錄與即時端點設定">
+              已核實快報 · 2026-12-22 09:05 HKT
+            </button>
+          </div>
+          <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-[var(--foreground)]">
+            環球經濟晨早快報
+          </h1>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+            昨晚（美股 12 月 21 日）驅動環球市況與華爾街升跌重點 · 每 3 小時自動更新（香港時間 HKT）
+          </p>
+        </div>
+
+        <!-- Refresh & Controls -->
+        <div class="flex flex-wrap items-center gap-2 shrink-0">
+          <div class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs">
+            <span class="text-[var(--muted-foreground)]">下次更新</span>
+            <span id="countdown-text" class="font-mono font-semibold tabular-nums text-[var(--foreground)]">02:54:12</span>
+            <button id="toggle-auto-btn" type="button" class="px-1.5 py-0.5 rounded text-xs font-medium soft-badge cursor-pointer" title="開關每 3 小時自動更新">
+              自動 ON
+            </button>
+          </div>
+
+          <button id="refresh-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-medium hover:opacity-90 cursor-pointer">
+            <svg id="refresh-icon" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+              <polyline points="21 3 21 9 15 9" />
+            </svg>
+            立即更新
+          </button>
+
+          <button id="scheme-btn" type="button" class="px-2.5 py-1.5 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs font-medium text-[var(--foreground)] hover:opacity-90 cursor-pointer" title="切換美股／港股升跌顏色習慣">
+            美股色 (綠升)
+          </button>
+
+          <button id="copy-brief-btn" type="button" class="px-2.5 py-1.5 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs font-medium text-[var(--foreground)] hover:opacity-90 cursor-pointer">
+            複製摘要
+          </button>
+        </div>
+      </div>
+
+      <!-- Thin progress line for 3-hour cycle -->
+      <div class="w-full h-1 rounded-full overflow-hidden progress-track" title="3 小時更新週期進度">
+        <div id="cycle-progress" class="h-full rounded-full bg-[var(--primary)] transition-all duration-1000" style="width: 3%;"></div>
+      </div>
+
+      <!-- Primary Navigation Tabs -->
+      <nav class="flex items-center gap-5 overflow-x-auto no-scrollbar -mb-4 pt-1 text-sm whitespace-nowrap" role="tablist">
+        <button data-tab="overview" class="tab-btn tab-active pb-3 cursor-pointer" role="tab">今日總覽</button>
+        <button data-tab="news" class="tab-btn tab-idle pb-3 cursor-pointer" role="tab">昨晚焦點新聞</button>
+        <button data-tab="movers" class="tab-btn tab-idle pb-3 cursor-pointer" role="tab">美股異動與跨資產</button>
+        <button data-tab="calendar" class="tab-btn tab-idle pb-3 cursor-pointer" role="tab">本週財經日曆</button>
+        <button data-tab="settings" class="tab-btn tab-idle pb-3 cursor-pointer" role="tab">3小時自動更新設定</button>
+      </nav>
+    </header>
+
+    <!-- Toast banner -->
+    <div id="toast-banner" class="hidden fixed bottom-4 right-4 z-50 px-3.5 py-2 rounded-lg bg-[var(--card)] border border-[var(--border)] shadow-lg text-xs font-medium text-[var(--foreground)]"></div>
+
+    <!-- Main Views -->
+    <main class="space-y-5">
+
+      <!-- ============ TAB 1: OVERVIEW ============ -->
+      <section id="tab-overview" class="tab-panel space-y-5 fade-in">
+
+        <!-- One-line Executive Summary -->
+        <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-sm font-semibold text-[var(--foreground)]">晨早 30 秒重點速讀</h2>
+            <button type="button" data-goto="news" class="goto-btn text-xs px-2 py-0.5 rounded mkt-up-bg font-medium cursor-pointer hover:opacity-85 transition-opacity">
+              風險偏好：偏暖但高度分化 →
+            </button>
+          </div>
+          <p id="exec-summary" class="text-sm leading-relaxed text-[var(--foreground)]">
+            昨晚美股無懼 <strong>10 年期美債息升穿 5%</strong> 與中東地緣緊張，三大指數連續第 4 日上升（標普創 2025 年 4 月以來最大四日升幅），主要由 <strong>Alphabet、Boeing、Netflix、Broadcom</strong> 等重磅股帶動。不過美國眾議院昨晚以 <strong>331–0 全票通過 AI 晶片出口管制新法</strong>，令費城半導體指數逆市跌 <strong>0.67%</strong>，設備股受壓。今晚及明日焦點全面轉向週三晚（21:30 HKT）公佈的<strong>美國核心 PCE 通脹</strong>。
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1 text-xs">
+            <button type="button" data-filter-cat="美股焦點" class="quick-filter-btn text-left flex items-start gap-2 rounded-lg bg-[var(--background)] border border-[var(--border)] p-2.5 card-hover cursor-pointer">
+              <span class="font-semibold mkt-up-text shrink-0">利好</span>
+              <span class="text-[var(--muted-foreground)]">AI 應用及科網平台買盤回流，VIX 恐慌指數連跌 4 日至 17.00；標普近乎收復 12 月失地。</span>
+            </button>
+            <button type="button" data-filter-cat="科技與晶片" class="quick-filter-btn text-left flex items-start gap-2 rounded-lg bg-[var(--background)] border border-[var(--border)] p-2.5 card-hover cursor-pointer">
+              <span class="font-semibold mkt-down-text shrink-0">利淡</span>
+              <span class="text-[var(--muted-foreground)]">10 年債息重上 5.02%，市場計入明年 1 月加息機率逾 80%；晶片出口新法拖累半導體設備股。</span>
+            </button>
+            <button type="button" data-goto="calendar" class="goto-btn text-left flex items-start gap-2 rounded-lg bg-[var(--background)] border border-[var(--border)] p-2.5 card-hover cursor-pointer">
+              <span class="font-semibold text-[var(--warning)] shrink-0">警惕</span>
+              <span class="text-[var(--muted-foreground)]">胡塞武裝襲沙特港口＋聖誕週交投淡靜，週三晚 PCE 及 GDP 同時出爐易放大波動。</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- US Index KPI Grid -->
+        <div class="space-y-2.5">
+          <div class="flex items-center justify-between">
+            <h2 class="text-sm font-semibold text-[var(--foreground)]">昨晚美股收市表現（12 月 21 日）</h2>
+            <span class="text-xs text-[var(--muted-foreground)]">資料：AP News / S&amp;P / Nasdaq / CEO Economy</span>
+          </div>
+          <div id="us-indices-grid" class="grid grid-cols-2 lg:grid-cols-3 gap-3"></div>
+        </div>
+
+        <!-- Split Panel: Top Drivers + Yield Curve & Cross-asset snapshot -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <!-- Left: Top 4 Key Stories -->
+          <div class="lg:col-span-7 rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between border-b border-[var(--border)] pb-2.5">
+              <h2 class="text-sm font-semibold text-[var(--foreground)]">影響美股升跌核心消息</h2>
+              <button type="button" data-goto="news" class="goto-btn text-xs font-medium text-[var(--link)] hover:underline cursor-pointer">
+                查看全部 6 則 →
+              </button>
+            </div>
+            <div id="overview-news-list" class="divide-y divide-[var(--border)]"></div>
+          </div>
+
+          <!-- Right: Yield Curve SVG + Macro Snapshot -->
+          <div class="lg:col-span-5 space-y-4">
+            <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-3">
+              <div class="flex items-center justify-between">
+                <h2 class="text-sm font-semibold text-[var(--foreground)]">美債孳息曲線（10Y 破 5%）</h2>
+                <span class="text-xs tabular-nums text-[var(--muted-foreground)]">10Y–2Y 利差 +16 bps</span>
+              </div>
+              <div id="yield-curve-chart" class="w-full overflow-x-auto"></div>
+              <div id="yield-curve-cards" class="grid grid-cols-5 gap-1 pt-1 text-center text-xs tabular-nums"></div>
+            </div>
+
+            <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <h2 class="text-sm font-semibold text-[var(--foreground)]">港股及亞太晨早參考</h2>
+                <span class="text-xs text-[var(--muted-foreground)]">12 月 21 日收市</span>
+              </div>
+              <div id="asia-strip" class="grid grid-cols-2 gap-2 text-xs"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TAB 2: NEWS ============ -->
+      <section id="tab-news" class="tab-panel hidden space-y-4 fade-in">
+        <!-- Category Filters + Search -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div id="category-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 text-xs whitespace-nowrap"></div>
+          <div class="relative w-full sm:w-64 shrink-0">
+            <input id="news-search" type="text" placeholder="搜尋關鍵字（如 Nvidia、油價、Fed）"
+              class="w-full px-3 py-1.5 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+          </div>
+        </div>
+
+        <div id="news-count-label" class="text-xs text-[var(--muted-foreground)]"></div>
+        <div id="full-news-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3.5"></div>
+      </section>
+
+      <!-- ============ TAB 3: MOVERS & CROSS-ASSET ============ -->
+      <section id="tab-movers" class="tab-panel hidden space-y-5 fade-in">
+        <!-- Stock breadth summary bar -->
+        <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 space-y-2.5">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span class="font-semibold text-[var(--foreground)]">重磅股升跌闊度（44 隻追蹤大型股）</span>
+            <span class="tabular-nums text-[var(--muted-foreground)]">
+              <strong class="mkt-up-text">27 隻上升 (61%)</strong> · <strong class="mkt-down-text">17 隻下跌 (39%)</strong>
+            </span>
+          </div>
+          <div class="flex w-full h-2 rounded-full overflow-hidden gap-0.5">
+            <div style="width: 61.4%; background-color: var(--mkt-up);" class="h-full"></div>
+            <div style="width: 38.6%; background-color: var(--mkt-down);" class="h-full"></div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between border-b border-[var(--border)] pb-2">
+              <h2 class="text-sm font-semibold mkt-up-text">昨晚強勢領升股</h2>
+              <span class="text-xs text-[var(--muted-foreground)]">收市價（美元）</span>
+            </div>
+            <div id="gainers-list" class="space-y-2.5"></div>
+          </div>
+
+          <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-3">
+            <div class="flex items-center justify-between border-b border-[var(--border)] pb-2">
+              <h2 class="text-sm font-semibold mkt-down-text">昨晚受壓下跌股</h2>
+              <span class="text-xs text-[var(--muted-foreground)]">收市價（美元）</span>
+            </div>
+            <div id="losers-list" class="space-y-2.5"></div>
+          </div>
+        </div>
+
+        <!-- Cross-Asset Table -->
+        <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-sm font-semibold text-[var(--foreground)]">外匯、原油與金屬跨資產表現</h2>
+            <span class="text-xs text-[var(--muted-foreground)]">資料：U.S. Treasury / ICE / CME / Kitco</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs text-left border-collapse">
+              <thead>
+                <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                  <th class="py-2 pr-3 font-medium">資產</th>
+                  <th class="py-2 px-3 font-medium text-right">最新水平</th>
+                  <th class="py-2 px-3 font-medium text-right">單日變動</th>
+                  <th class="py-2 pl-3 font-medium">市場解讀</th>
+                </tr>
+              </thead>
+              <tbody id="cross-asset-tbody" class="divide-y divide-[var(--border)]"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TAB 4: CALENDAR ============ -->
+      <section id="tab-calendar" class="tab-panel hidden space-y-4 fade-in">
+        <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-sm font-semibold text-[var(--foreground)]">聖誕節縮短週重要財經日程（已換算香港時間 HKT）</h2>
+            <span class="text-xs warn-badge px-2 py-0.5 rounded font-medium">本週美股僅約 23 小時交易</span>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)]">
+            提醒：12 月美國東岸時間 (EST) 與香港 (HKT) 相差 13 小時。假期成交偏淡，週三核心 PCE 與 GDP 同場出爐時，波幅及買賣差價容易擴大。
+          </p>
+        </div>
+
+        <div id="calendar-list" class="space-y-3"></div>
+      </section>
+
+      <!-- ============ TAB 5: AUTO-UPDATE SETTINGS ============ -->
+      <section id="tab-settings" class="tab-panel hidden space-y-4 fade-in">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+          <div class="lg:col-span-7 rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-4">
+            <h2 class="text-sm font-semibold text-[var(--foreground)]">每天 8 次 · 每 3 小時更新時段表（HKT）</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">
+              小工具對齊香港時間整點每 3 小時更新一次，自動切換對應時段版本標題並倒數至下一輪更新。
+            </p>
+            <div id="schedule-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs"></div>
+
+            <div class="border-t border-[var(--border)] pt-4 space-y-3">
+              <h3 class="text-xs font-semibold text-[var(--foreground)]">連線即時資料源（選填）</h3>
+              <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+                在預覽視窗內由於安全限制（CSP），外部網站抓取會自動改用已核實快報；若你使用附送的 <code class="px-1 py-0.5 rounded bg-[var(--background)] border border-[var(--border)] text-[var(--code-foreground)]">update_brief.py</code> 在自己電腦或伺服器啟動，填入本機 JSON 位址即可每 3 小時自動拉取真即時新聞與 Yahoo Finance 報價：
+              </p>
+              <div class="flex flex-col sm:flex-row gap-2">
+                <input id="api-url-input" type="url" placeholder="例：http://localhost:8765/api/brief"
+                  class="flex-1 px-3 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+                <button id="save-api-btn" type="button" class="px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-medium hover:opacity-90 cursor-pointer shrink-0">
+                  儲存並測試
+                </button>
+              </div>
+              <div id="api-status-msg" class="text-xs text-[var(--muted-foreground)]"></div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-3">
+            <h2 class="text-sm font-semibold text-[var(--foreground)]">如何在電腦／雲端真正自動每 3 小時抓新聞？</h2>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+              我已於工作目錄同時建立零依賴 Python 自動更新腳本 <code class="px-1 py-0.5 rounded bg-[var(--background)] border border-[var(--border)] text-[var(--code-foreground)]">morning-market-tool/update_brief.py</code>，可直接抓取 Yahoo Finance 報價及 CNBC / Google News RSS：
+            </p>
+            <div class="rounded-lg bg-[var(--background)] border border-[var(--border)] p-3 font-mono text-xs space-y-2 overflow-x-auto text-[var(--code-foreground)]">
+              <div class="text-[var(--muted-foreground)]"># 1. 立即更新一次並啟動本機服務</div>
+              <div>python3 update_brief.py --serve</div>
+              <div class="text-[var(--muted-foreground)] pt-1"># 2. 背景每 3 小時自動更新</div>
+              <div>python3 update_brief.py --daemon</div>
+              <div class="text-[var(--muted-foreground)] pt-1"># 3. 或加到 Linux/Mac crontab</div>
+              <div>0 */3 * * * python3 /path/update_brief.py --once</div>
+            </div>
+            <div class="rounded-lg bg-[var(--background)] border border-[var(--border)] p-3 text-xs space-y-1.5">
+              <div class="font-semibold text-[var(--foreground)]">小貼士：</div>
+              <ul class="list-disc pl-4 space-y-1 text-[var(--muted-foreground)]">
+                <li>亦支援配合 <strong>GitHub Actions</strong>（<code class="font-mono">cron: '0 */3 * * *'</code>）免費定時執行並自動發佈到 GitHub Pages，手機每日朝早開 bookmark 即睇！</li>
+                <li>點擊頁頂「<strong>複製摘要</strong>」可一鍵產生 WhatsApp / Telegram 晨早訊息格式。</li>
+              </ul>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              <button id="reset-log-btn" type="button" class="px-2.5 py-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-xs text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer">
+                重置本地偏好設定
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Update History Log -->
+        <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 space-y-2.5">
+          <h2 class="text-sm font-semibold text-[var(--foreground)]">最近更新紀錄</h2>
+          <div id="update-log-list" class="divide-y divide-[var(--border)] text-xs"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Disclaimer -->
+    <footer class="border-t border-[var(--border)] pt-3 pb-2 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+      <div>數據來源：AP News、CEO Economy、Kitco News、U.S. Treasury、Fed、RTHK、Xinhua 等公開資訊。僅供資訊參考，不構成投資建議。</div>
+      <div class="tabular-nums">更新頻率：每 3 小時（HKT）</div>
+    </footer>
+  </div>
+
+  <!-- News Detail Drawer / Modal -->
+  <div id="news-modal" class="hidden fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div id="modal-backdrop" class="absolute inset-0 drawer-backdrop"></div>
+    <div class="relative z-10 w-full sm:max-w-xl rounded-t-2xl sm:rounded-2xl bg-[var(--card)] border border-[var(--border)] p-5 space-y-4 max-h-[85vh] overflow-y-auto shadow-2xl">
+      <div class="flex items-start justify-between gap-3">
+        <div class="space-y-1.5">
+          <div id="modal-badges" class="flex flex-wrap items-center gap-1.5 text-xs"></div>
+          <h3 id="modal-title" class="text-base sm:text-lg font-bold text-[var(--foreground)] leading-snug"></h3>
+        </div>
+        <button id="modal-close" type="button" class="p-1.5 rounded-lg bg-[var(--background)] border border-[var(--border)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer shrink-0" aria-label="關閉">
+          ✕
+        </button>
+      </div>
+      <p id="modal-body" class="text-sm leading-relaxed text-[var(--foreground)]"></p>
+      <div class="rounded-xl bg-[var(--background)] border border-[var(--border)] p-3.5 space-y-1.5">
+        <div class="text-xs font-semibold text-[var(--foreground)]">對美股及環球市場影響</div>
+        <p id="modal-impact" class="text-xs leading-relaxed text-[var(--muted-foreground)]"></p>
+      </div>
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)] pt-1 border-t border-[var(--border)]">
+        <span id="modal-meta"></span>
+        <span id="modal-tickers" class="font-mono text-[var(--foreground)]"></span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // Verified Market Briefing Snapshot (Dec 21, 2026 US Close -> Dec 22 HKT AM)
+    // =========================================================================
+    const SNAPSHOT_DATA = {
+      updatedAt: "2026-12-22 09:05 HKT",
+      usSessionDate: "2026-12-21",
+      sourceMode: "已核實快報",
+      execSummary:
+        "昨晚美股無懼 10 年期美債息升穿 5% 與中東地緣緊張，三大指數連續第 4 日上升（標普創 2025 年 4 月以來最大四日升幅），主要由 Alphabet、Boeing、Netflix、Broadcom 等重磅股帶動。不過美國眾議院昨晚以 331–0 全票通過 AI 晶片出口管制新法，令費城半導體指數逆市跌 0.67%，設備股受壓。焦點全面轉向週三晚（21:30 HKT）公佈的美國核心 PCE 通脹。",
+      usIndices: [
+        { symbol: "SPX", name: "標普 500", price: "7,349.16", change: "+47.83", pct: "+0.66%", dir: "up", note: "4連升 · YTD +7.36%" },
+        { symbol: "DJI", name: "道瓊斯指數", price: "49,799.83", change: "+225.20", pct: "+0.45%", dir: "up", note: "4連升 · YTD +3.61%" },
+        { symbol: "IXIC", name: "納斯達克綜合", price: "25,017.28", change: "+129.10", pct: "+0.52%", dir: "up", note: "重上 25,000 點" },
+        { symbol: "RUT", name: "羅素 2000", price: "2,695.66", change: "+8.49", pct: "+0.32%", dir: "up", note: "中小股 4 連升" },
+        { symbol: "SOX", name: "費城半導體", price: "10,125.62", change: "-68.79", pct: "-0.67%", dir: "down", note: "受出口新法拖累" },
+        { symbol: "VIX", name: "VIX 恐慌指數", price: "17.00", change: "-0.39", pct: "-2.24%", dir: "down", note: "連跌 4 日 · 情緒回穩", invertGood: true }
+      ],
+      yieldCurve: [
+        { tenor: "3M", value: 4.45, delta: "+3" },
+        { tenor: "2Y", value: 4.86, delta: "+5" },
+        { tenor: "5Y", value: 4.86, delta: "+4" },
+        { tenor: "10Y", value: 5.02, delta: "+4" },
+        { tenor: "30Y", value: 5.41, delta: "+4" }
+      ],
+      asiaIndices: [
+        { name: "恒生指數 HSI", price: "22,214.80", pct: "+0.95%", dir: "up", note: "+208 點" },
+        { name: "日經 225", price: "61,438.76", pct: "+1.58%", dir: "up", note: "+956 點" },
+        { name: "韓國 KOSPI", price: "5,290.34", pct: "+2.72%", dir: "up", note: "晶片出口急升" },
+        { name: "歐洲 STOXX 600", price: "647.10", pct: "+0.50%", dir: "up", note: "國防+3.5%" }
+      ],
+      gainers: [
+        { ticker: "BA", name: "波音 Boeing", price: "$161.18", pct: "+3.10%", reason: "領升大型股及道指成份股" },
+        { ticker: "GOOGL", name: "Alphabet", price: "$290.16", pct: "+2.72%", reason: "AI 應用與平台股買盤回流" },
+        { ticker: "NFLX", name: "Netflix", price: "$63.07", pct: "+2.50%", reason: "大型科網消費股走強" },
+        { ticker: "AVGO", name: "博通 Broadcom", price: "$399.79", pct: "+2.24%", reason: "受惠 ASIC 與網通需求支持" },
+        { ticker: "AMZN", name: "亞馬遜 Amazon", price: "$269.62", pct: "+1.98%", reason: "年底消費及雲端預期偏穩" }
+      ],
+      losers: [
+        { ticker: "AMAT", name: "應用材料 Applied Materials", price: "$317.75", pct: "-3.20%", reason: "出口管制收緊設備對華銷售" },
+        { ticker: "LRCX", name: "科林研發 Lam Research", price: "$191.13", pct: "-3.07%", reason: "盟友 150 日內需對齊限制" },
+        { ticker: "QCOM", name: "高通 Qualcomm", price: "$165.15", pct: "-2.19%", reason: "晶片板塊分化調整" },
+        { ticker: "AMD", name: "AMD", price: "$504.94", pct: "-1.54%", reason: "高階 AI 晶片追蹤監管壓力" }
+      ],
+      crossAssets: [
+        { name: "美元指數 (DXY)", level: "106.18", pct: "-0.10%", dir: "down", note: "輕微回吐，本月仍累升 1.71%" },
+        { name: "歐元 / 美元", level: "1.0705", pct: "-0.23%", dir: "down", note: "本月累跌 2.08%" },
+        { name: "美元 / 日圓", level: "161.59", pct: "+0.06%", dir: "up", note: "日銀加息至 ~1.5% 週一生效，日圓淡靜" },
+        { name: "紐約期金", level: "$3,635.70", pct: "-1.15%", dir: "down", note: "10Y 美債息破 5% 壓抑無息資產" },
+        { name: "現貨白銀", level: "$41.98", pct: "-1.86%", dir: "down", note: "隨金價回調，觀望週三 PCE" },
+        { name: "紐約期銅", level: "$5.50 / lb", pct: "+2.15%", dir: "up", note: "倫銅企穩 $12,000/噸，供應中斷推升" },
+        { name: "WTI 原油", level: "$81.80", pct: "+0.68%", dir: "up", note: "中東航運及沙特港口受襲支撐" },
+        { name: "布蘭特原油", level: "$88.76", pct: "-1.40%", dir: "down", note: "早段衝上 $90.60 後回軟（較前結算）" }
+      ],
+      news: [
+        {
+          id: "n1",
+          category: "科技與晶片",
+          impact: "高衝擊",
+          impactType: "warn",
+          sentiment: "利淡晶片設備",
+          sentDir: "down",
+          time: "2026-12-21 美股盤中／收市",
+          title: "美國眾議院 331–0 全票通過史上最嚴 AI 晶片出口管制法案",
+          summary: "繼參議院週日一致通過後，眾議院以 331–0 通過《2026 年出口管制現代化法案》，打包 OVERWATCH、MATCH、Chip Security 等五項條文，現交特朗普簽署。",
+          detail: "法案要求所有出口海外的高階 AI 晶片配備位置追蹤驗證技術，防止轉口或走私至中國等地；出口違規民事罰款由交易額 2 倍倍增至 4 倍，追訴期由 5 年延至 10 年，並要求盟友在 150 日內對齊關鍵半導體製造設備出口管制。",
+          marketImpact: "費城半導體指數逆市下跌 0.67%，半導體設備股應用材料 (-3.20%) 及科林研發 (-3.07%) 領跌；不過大型 AI 應用與平台股如 Alphabet (+2.72%)、Broadcom (+2.24%) 及 Amazon (+1.98%) 仍獲資金力撐。",
+          source: "AP News / The Guardian / Al Jazeera",
+          tickers: "SOX · AMAT · LRCX · NVDA · QCOM"
+        },
+        {
+          id: "n2",
+          category: "聯儲局與債息",
+          impact: "高衝擊",
+          impactType: "warn",
+          sentiment: "債息破 5% 壓金價",
+          sentDir: "down",
+          time: "2026-12-21 美債收市",
+          title: "10 年期美債息重上 5.02%，市場料明年 1 月再加息機率逾 80%",
+          summary: "美債孳息率全線上升（2 年期升 5 bps 至 4.86%、10 年期升 4 bps 至 5.02%、30 年期升 4 bps 至 5.41%）；聯儲局另宣佈維持大行額外資本要求不變。",
+          detail: "繼紐約聯儲總裁 John Williams 上週五指通脹動力轉變需更緊縮貨幣政策後，利率期貨繼續計入明年 1 月加息 25 個基點超過 80% 機率。與此同時，聯儲局週一公佈維持大型複雜銀行的額外資本要求於 2026 年水平。",
+          marketImpact: "高息環境未削弱美股連升勢頭（股市對盈利及 AI 主題仍有憧憬），但顯著壓制無息貴金屬，期金跌 1.15% 至 $3,635.70、現貨白銀跌 1.86%。",
+          source: "U.S. Treasury / Federal Reserve / Kitco",
+          tickers: "10Y · DXY · XAU · XAG · XLF"
+        },
+        {
+          id: "n3",
+          category: "美股焦點",
+          impact: "高衝擊",
+          impactType: "soft",
+          sentiment: "大市 4 連升",
+          sentDir: "up",
+          time: "2026-12-21 美股收市",
+          title: "三大指數連升第 4 日，標普創 2025 年 4 月以來最大四日升幅",
+          summary: "標普 500 升 0.66% 至 7,349.16，近乎收復 12 月全月失地（MTD +0.06%）；道指升 225 點、納指重企 25,017 點，VIX 恐慌指數連跌 4 日至 17.00。",
+          detail: "雖然半導體設備及部份高估值 AI 晶片股回吐，但資金廣泛流向航空工業、軟件平台及數碼娛樂（波音 +3.10%、Alphabet +2.72%、Netflix +2.50%）。追蹤的 44 隻重磅股中有 27 隻錄得升幅，市場闊度明顯改善。",
+          marketImpact: "短線買盤押注「年終反彈」（Santa rally），但需提防標普仍距 10 月初高位 7,818.93 低約 6%，週三數據將決定升勢能否延續。",
+          source: "AP News / CEO Economy / Kitco",
+          tickers: "SPX · DJI · IXIC · BA · GOOGL · NFLX"
+        },
+        {
+          id: "n4",
+          category: "地緣與油金",
+          impact: "高衝擊",
+          impactType: "warn",
+          sentiment: "油價高企反覆",
+          sentDir: "up",
+          time: "2026-12-21 歐洲至美盤",
+          title: "胡塞武裝襲沙特吉贊港＋霍爾木茲海峽再有船隻遇襲",
+          summary: "中東多條原油出口航道風險升溫，推高航運及保險溢價；WTI 原油收升 0.68% 至 $81.80，布蘭特早段升破 $90.60 後回吐至 $88.76。",
+          detail: "也門胡塞武裝襲擊沙特吉贊港（Jazan）碼頭並威脅航運樞紐，加上英國海事貿易行動辦公室確認霍爾木茲海峽有船隻遭擊中及巴士拉轉運受擾。不過，市場對 2027 年全球石油供應過剩的預期限制了油價升幅。",
+          marketImpact: "油價企高令環球通脹黏性風險回升，間接支撐美債息於 5% 高位徘徊，並加劇聯儲局明年偏鷹預期。",
+          source: "Reuters / Nasdaq / FXStreet / Vantage",
+          tickers: "WTI · Brent · XLE"
+        },
+        {
+          id: "n5",
+          category: "地緣與油金",
+          impact: "中衝擊",
+          impactType: "soft",
+          sentiment: "銅價急升 2.15%",
+          sentDir: "up",
+          time: "2026-12-21 商品結算",
+          title: "礦場不可抗力兼多國限產，紐約期銅急升 2.15% 領漲跨資產",
+          summary: "巴里克礦業（Barrick Mining）就巴基斯坦 Reko Diq 銅金礦宣布不可抗力，疊加智利停產及剛果限制出口，紐約期銅漲至 $5.50/磅。",
+          detail: "倫敦銅價企穩每噸 12,000 美元之上。除 Reko Diq 遇襲後停頓外，英美資源位於智利的 Los Bronces 礦場暫停運作，而剛果（金）的出口限制進一步抽緊全球銅礦供應。",
+          marketImpact: "銅價走強與昨日金銀急跌形成鮮明對比，反映商品市場受實物供應瓶頸驅動而非純粹宏觀避險交易。",
+          source: "CEO Economy / Kitco News",
+          tickers: "HG=F · FCX · GOLD"
+        },
+        {
+          id: "n6",
+          category: "亞太與港股",
+          impact: "中衝擊",
+          impactType: "soft",
+          sentiment: "亞股普遍造好",
+          sentDir: "up",
+          time: "2026-12-21 亞太收市",
+          title: "內地 LPR 連 19 個月不變兼預告積極財策，恒指升 0.95%；日銀加息 1.5% 生效",
+          summary: "中國維持 1 年期 LPR 3.0% 及 5 年期 3.5%，昨日恒指升 208 點收報 22,214.80。日經漲 1.58%、韓國 KOSPI 因晶片出口飆 237.3% 大升 2.72%。",
+          detail: "中國官員同時表態 2027 年將實施更積極財政政策；日本方面，日央行上週宣佈加息至約 1.5% 於週一正式生效，惟日圓反應平淡企 161.59。值得香港投資者留意的是，美國最新 AI 晶片出口管制法案對中港科技股情緒可能帶來反覆壓力。",
+          marketImpact: "美股 4 連升有利港股早段氣氛，但須密切觀察恒生科技指數在美國出口新法消息下的資金流向及人民幣走勢。",
+          source: "RTHK / Xinhua / Admiral Markets",
+          tickers: "HSI · N225 · KOSPI · USD/JPY"
+        }
+      ],
+      calendar: [
+        {
+          day: "今日 · 12 月 22 日（週二）",
+          timeHKT: "23:00 HKT",
+          timeET: "10:00 ET",
+          event: "美國 12 月諮商會消費者信心指數 (CB Consumer Confidence)",
+          impact: "中",
+          detail: "繼上週五密大消費信心最終報 56.4（勝預期 55.7）後，續檢視聖誕消費動能。"
+        },
+        {
+          day: "明日 · 12 月 23 日（週三）",
+          timeHKT: "21:30 HKT",
+          timeET: "08:30 ET",
+          event: "美國 11 月核心 PCE 物價指數（聯儲局首選通脹指標）",
+          impact: "極高",
+          detail: "市場預期按月 +0.2%（前值 +0.3%）、按年 +3.3%。若低過預期，有望紓緩 1 月加息壓力並提振金價與科技股。"
+        },
+        {
+          day: "明日 · 12 月 23 日（週三）",
+          timeHKT: "21:30 HKT",
+          timeET: "08:30 ET",
+          event: "美國 Q3 GDP 終值、11 月個人收入支出、耐用品訂單及新屋銷售",
+          impact: "高",
+          detail: "GDP 終值預期 4.3%（與前值相同）；耐用品訂單預期 -0.5%。多項數據同分鐘公佈，慎防短線急震。"
+        },
+        {
+          day: "12 月 24 日（週四）",
+          timeHKT: "21:30 HKT",
+          timeET: "08:30 ET",
+          event: "美國上週初領失業金人數",
+          impact: "中",
+          detail: "芝加哥聯儲活動指數 11 月轉弱至 -0.15，就業數據將印證勞動市場是否降溫。"
+        },
+        {
+          day: "12 月 25 日（週五凌晨）",
+          timeHKT: "02:00 HKT",
+          timeET: "週四 13:00 ET",
+          event: "平安夜美股提早半日收市（美債 03:00 HKT 收市）",
+          impact: "提示",
+          detail: "交投進一步轉淡，尾市及期貨盤買賣差價可能拉闊。"
+        },
+        {
+          day: "12 月 25 日（週五）",
+          timeHKT: "全日",
+          timeET: "全日",
+          event: "聖誕節假期：美股及港股全日休市",
+          impact: "提示",
+          detail: "市場休市，晨早快報將重點追蹤外匯、加密資產及突發地緣新聞。"
+        }
+      ]
+    };
+
+    const SCHEDULE_SLOTS = [
+      { h: 0, label: "美股中段快報" },
+      { h: 3, label: "美股尾市速遞" },
+      { h: 6, label: "美股收市晨報" },
+      { h: 9, label: "港股開市前版" },
+      { h: 12, label: "亞洲午間版" },
+      { h: 15, label: "歐股開市前版" },
+      { h: 18, label: "港股收市版" },
+      { h: 21, label: "美股盤前版" }
+    ];
+
+    const CATEGORIES = ["全部", "美股焦點", "科技與晶片", "聯儲局與債息", "地緣與油金", "亞太與港股"];
+
+    // Safe storage wrapper (prevents SecurityError in sandboxed iframes from breaking all buttons!)
+    const memoryStore = {};
+    const safeStorage = {
+      get(key) {
+        try {
+          return window.localStorage ? window.localStorage.getItem(key) : (memoryStore[key] ?? null);
+        } catch {
+          return memoryStore[key] ?? null;
+        }
+      },
+      set(key, val) {
+        memoryStore[key] = String(val);
+        try {
+          if (window.localStorage) window.localStorage.setItem(key, String(val));
+        } catch {
+          // ignore sandbox storage restriction
+        }
+      },
+      remove(key) {
+        delete memoryStore[key];
+        try {
+          if (window.localStorage) window.localStorage.removeItem(key);
+        } catch {
+          // ignore sandbox storage restriction
+        }
+      }
+    };
+
+    function safeParseJSON(raw, fallback) {
+      try {
+        return raw ? JSON.parse(raw) : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    // State
+    let state = {
+      data: SNAPSHOT_DATA,
+      activeTab: "overview",
+      activeCategory: "全部",
+      searchQuery: "",
+      autoRefresh: safeStorage.get("gm_auto_refresh") !== "false",
+      scheme: safeStorage.get("gm_color_scheme") || "us",
+      apiUrl: safeStorage.get("gm_api_url") || "",
+      logs: safeParseJSON(safeStorage.get("gm_update_logs"), [])
+    };
+
+    if (!Array.isArray(state.logs) || !state.logs.length) {
+      state.logs = [
+        { time: SNAPSHOT_DATA.updatedAt, mode: "核實快報", msg: "已載入 2026-12-21 美股收市數據、6 則焦點新聞及本週財經日曆。" }
+      ];
+    }
+
+    // Apply scheme immediately
+    document.body.setAttribute("data-scheme", state.scheme);
+
+    // Helpers
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function getHKTNow() {
+      const now = new Date();
+      const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+      return new Date(utcMs + 8 * 3600000);
+    }
+
+    function formatHKT(d) {
+      const pad = n => String(n).padStart(2, "0");
+      return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())} HKT`;
+    }
+
+    function getCurrentSlotInfo() {
+      const hkt = getHKTNow();
+      const slotHour = Math.floor(hkt.getHours() / 3) * 3;
+      const slot = SCHEDULE_SLOTS.find(s => s.h === slotHour) || SCHEDULE_SLOTS[0];
+      const next = new Date(hkt);
+      next.setHours(slotHour + 3, 0, 0, 0);
+      const remainingSec = Math.max(0, Math.floor((next.getTime() - hkt.getTime()) / 1000));
+      const elapsedSec = 10800 - remainingSec;
+      return { slotHour, slotLabel: `${String(slot.h).padStart(2, "0")}:00 ${slot.label}`, remainingSec, pct: Math.min(100, Math.max(1, (elapsedSec / 10800) * 100)) };
+    }
+
+    function formatCountdown(sec) {
+      const h = Math.floor(sec / 3600);
+      const m = Math.floor((sec % 3600) / 60);
+      const s = sec % 60;
+      return [h, m, s].map(v => String(v).padStart(2, "0")).join(":");
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast-banner");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add("hidden"), 2800);
+    }
+
+    function addLog(mode, msg) {
+      const entry = { time: formatHKT(getHKTNow()), mode, msg };
+      state.logs.unshift(entry);
+      state.logs = state.logs.slice(0, 12);
+      safeStorage.set("gm_update_logs", JSON.stringify(state.logs));
+      renderUpdateLogs();
+    }
+
+    function dirClass(dir, invertGood) {
+      if (invertGood) return dir === "down" ? "mkt-up-text" : "mkt-down-text";
+      return dir === "up" ? "mkt-up-text" : "mkt-down-text";
+    }
+
+    function dirBgClass(dir, invertGood) {
+      if (invertGood) return dir === "down" ? "mkt-up-bg" : "mkt-down-bg";
+      return dir === "up" ? "mkt-up-bg" : "mkt-down-bg";
+    }
+
+    // Render functions
+    function renderHeaderControls() {
+      const info = getCurrentSlotInfo();
+      document.getElementById("edition-badge").textContent = info.slotLabel;
+      document.getElementById("sync-status").textContent = `${state.data.sourceMode} · ${state.data.updatedAt}`;
+      document.getElementById("countdown-text").textContent = state.autoRefresh ? formatCountdown(info.remainingSec) : "已暫停";
+      document.getElementById("cycle-progress").style.width = state.autoRefresh ? `${info.pct.toFixed(1)}%` : "0%";
+      document.getElementById("toggle-auto-btn").textContent = state.autoRefresh ? "自動 ON" : "自動 OFF";
+      document.getElementById("scheme-btn").textContent = state.scheme === "us" ? "美股色 (綠升)" : "港股色 (紅升)";
+    }
+
+    function renderIndices() {
+      const grid = document.getElementById("us-indices-grid");
+      grid.innerHTML = state.data.usIndices.map(idx => `
+        <button type="button" data-index-symbol="${escapeHtml(idx.symbol)}" class="index-card-btn text-left rounded-xl bg-[var(--card)] border border-[var(--border)] p-3.5 sm:p-4 card-hover cursor-pointer space-y-1.5 min-w-0 w-full">
+          <div class="flex items-center justify-between gap-2 text-xs">
+            <span class="font-medium text-[var(--muted-foreground)] truncate">${escapeHtml(idx.name)}</span>
+            <span class="font-mono text-[var(--placeholder)] shrink-0">${escapeHtml(idx.symbol)}</span>
+          </div>
+          <div class="text-lg sm:text-xl font-bold tabular-nums tracking-tight text-[var(--foreground)]">
+            ${escapeHtml(idx.price)}
+          </div>
+          <div class="flex flex-wrap items-center gap-1.5 text-xs tabular-nums">
+            <span class="px-1.5 py-0.5 rounded font-semibold ${dirBgClass(idx.dir, idx.invertGood)}">${escapeHtml(idx.pct)}</span>
+            <span class="font-medium ${dirClass(idx.dir, idx.invertGood)}">${escapeHtml(idx.change)}</span>
+          </div>
+          <div class="flex items-center justify-between gap-1 text-xs text-[var(--muted-foreground)]">
+            <span class="truncate">${escapeHtml(idx.note)}</span>
+            <span class="shrink-0 opacity-70">詳情 →</span>
+          </div>
+        </button>
+      `).join("");
+    }
+
+    function renderYieldCurve() {
+      const container = document.getElementById("yield-curve-chart");
+      const cardsEl = document.getElementById("yield-curve-cards");
+      const pts = state.data.yieldCurve || [];
+      if (!pts.length) {
+        container.innerHTML = `<div class="text-xs text-[var(--muted-foreground)] py-6 text-center">暫無美債息數據</div>`;
+        cardsEl.innerHTML = "";
+        return;
+      }
+
+      const w = 360, h = 132, padL = 42, padR = 20, padT = 18, padB = 26;
+      const vals = pts.map(p => Number(p.value));
+      const minV = Math.min(4.2, Math.floor((Math.min(...vals) - 0.15) * 10) / 10);
+      const maxV = Math.max(5.6, Math.ceil((Math.max(...vals) + 0.15) * 10) / 10);
+      const xStep = pts.length > 1 ? (w - padL - padR) / (pts.length - 1) : 0;
+      const yPos = v => padT + ((maxV - v) / Math.max(0.2, maxV - minV)) * (h - padT - padB);
+
+      const coords = pts.map((p, i) => ({
+        x: pts.length > 1 ? padL + i * xStep : (w + padL - padR) / 2,
+        y: yPos(Number(p.value)),
+        tenor: p.tenor,
+        value: Number(p.value),
+        delta: String(p.delta || "0")
+      }));
+      const linePath = coords.map((c, i) => `${i === 0 ? "M" : "L"}${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(" ");
+      const areaPath = pts.length > 1
+        ? `${linePath} L${coords[coords.length - 1].x.toFixed(1)},${h - padB} L${coords[0].x.toFixed(1)},${h - padB} Z`
+        : "";
+      const fiveY = yPos(5.0);
+
+      container.innerHTML = `
+        <svg viewBox="0 0 ${w} ${h}" class="w-full h-auto block" role="img" aria-label="美國國債孳息曲線圖">
+          <defs>
+            <linearGradient id="ycGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="var(--primary)" stop-opacity="0.22" />
+              <stop offset="100%" stop-color="var(--primary)" stop-opacity="0.01" />
+            </linearGradient>
+          </defs>
+          <!-- 5.0% threshold reference line -->
+          <line x1="${padL}" y1="${fiveY}" x2="${w - padR}" y2="${fiveY}" stroke="var(--warning)" stroke-width="1" stroke-dasharray="4 3" opacity="0.75" />
+          <text x="${padL - 5}" y="${fiveY + 4}" text-anchor="end" font-size="12" fill="var(--warning)">5.0%</text>
+          <text x="${padL - 5}" y="${yPos(4.5) + 4}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">4.5%</text>
+          <text x="${padL - 5}" y="${yPos(5.5) + 4}" text-anchor="end" font-size="12" fill="var(--muted-foreground)">5.5%</text>
+          ${areaPath ? `<path d="${areaPath}" fill="url(#ycGrad)" />` : ""}
+          ${pts.length > 1 ? `<path d="${linePath}" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />` : ""}
+          ${coords.map(c => `
+            <circle cx="${c.x}" cy="${c.y}" r="3.8" fill="var(--card)" stroke="${c.value >= 5 ? "var(--warning)" : "var(--primary)"}" stroke-width="2" />
+            <text x="${c.x}" y="${c.y - 8}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--foreground)">${c.value.toFixed(2)}%</text>
+            <text x="${c.x}" y="${h - 6}" text-anchor="middle" font-size="12" fill="var(--muted-foreground)">${escapeHtml(c.tenor)}</text>
+          `).join("")}
+        </svg>
+      `;
+
+      const cols = Math.min(5, Math.max(2, coords.length));
+      cardsEl.className = "grid gap-1 pt-1 text-center text-xs tabular-nums";
+      cardsEl.style.gridTemplateColumns = `repeat(${cols}, minmax(0, 1fr))`;
+      cardsEl.innerHTML = coords.map(c => `
+        <button type="button" data-filter-cat="聯儲局與債息" class="quick-filter-btn rounded bg-[var(--background)] border border-[var(--border)] py-1.5 card-hover cursor-pointer" title="查看聯儲局與債息相關新聞">
+          <div class="text-[var(--muted-foreground)]">${escapeHtml(c.tenor)}</div>
+          <div class="font-semibold">${c.value.toFixed(2)}%</div>
+          <div class="text-[var(--warning)]">${escapeHtml(c.delta)}bp</div>
+        </button>
+      `).join("");
+    }
+
+    function renderAsiaStrip() {
+      const el = document.getElementById("asia-strip");
+      el.innerHTML = state.data.asiaIndices.map(a => `
+        <button type="button" data-filter-cat="亞太與港股" class="quick-filter-btn text-left rounded-lg bg-[var(--background)] border border-[var(--border)] p-2.5 space-y-1 card-hover cursor-pointer" title="查看亞太與港股相關新聞">
+          <div class="text-[var(--muted-foreground)] truncate">${escapeHtml(a.name)}</div>
+          <div class="flex items-baseline justify-between gap-1 tabular-nums">
+            <span class="font-semibold text-[var(--foreground)]">${escapeHtml(a.price)}</span>
+            <span class="font-semibold ${dirClass(a.dir)}">${escapeHtml(a.pct)}</span>
+          </div>
+          <div class="text-[var(--muted-foreground)] truncate">${escapeHtml(a.note)}</div>
+        </button>
+      `).join("");
+    }
+
+    function renderOverviewNews() {
+      const el = document.getElementById("overview-news-list");
+      el.innerHTML = state.data.news.slice(0, 4).map(n => `
+        <article class="py-3 first:pt-1 last:pb-0 cursor-pointer group" data-news-id="${escapeHtml(n.id)}" role="button" tabindex="0">
+          <div class="flex flex-wrap items-center gap-1.5 mb-1 text-xs">
+            <span class="px-1.5 py-0.5 rounded font-medium ${n.impactType === "warn" ? "warn-badge" : "soft-badge"}">${escapeHtml(n.impact)}</span>
+            <span class="px-1.5 py-0.5 rounded neutral-badge">${escapeHtml(n.category)}</span>
+            <span class="ml-auto font-medium ${dirClass(n.sentDir)}">${escapeHtml(n.sentiment)}</span>
+          </div>
+          <h3 class="text-sm font-semibold text-[var(--foreground)] group-hover:text-[var(--link)] transition-colors leading-snug">
+            ${escapeHtml(n.title)}
+          </h3>
+          <p class="mt-1 text-xs text-[var(--muted-foreground)] leading-relaxed line-clamp-2">
+            ${escapeHtml(n.summary)}
+          </p>
+        </article>
+      `).join("");
+    }
+
+    function renderCategories() {
+      const el = document.getElementById("category-filters");
+      el.innerHTML = CATEGORIES.map(cat => `
+        <button type="button" data-cat="${escapeHtml(cat)}"
+          class="cat-chip px-3 py-1 rounded-full border text-xs font-medium cursor-pointer transition-colors ${state.activeCategory === cat ? "chip-active" : "chip-idle"}">
+          ${escapeHtml(cat)}
+        </button>
+      `).join("");
+      el.querySelectorAll(".cat-chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.activeCategory = btn.dataset.cat;
+          renderCategories();
+          renderFullNews();
+        });
+      });
+    }
+
+    function renderFullNews() {
+      const q = state.searchQuery.trim().toLowerCase();
+      const filtered = state.data.news.filter(n => {
+        const matchCat = state.activeCategory === "全部" || n.category === state.activeCategory;
+        const matchQ = !q ||
+          n.title.toLowerCase().includes(q) ||
+          n.summary.toLowerCase().includes(q) ||
+          n.tickers.toLowerCase().includes(q) ||
+          n.detail.toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+      document.getElementById("news-count-label").textContent = `顯示 ${filtered.length} 則新聞（點擊卡片閱讀詳細市場影響）`;
+      const grid = document.getElementById("full-news-grid");
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="col-span-full rounded-xl bg-[var(--card)] border border-[var(--border)] p-8 text-center text-xs text-[var(--muted-foreground)]">找不到符合條件的新聞，請嘗試清除搜尋字詞。</div>`;
+        return;
+      }
+      grid.innerHTML = filtered.map(n => `
+        <article data-news-id="${escapeHtml(n.id)}" role="button" tabindex="0" class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 sm:p-5 card-hover cursor-pointer flex flex-col justify-between gap-3">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-1.5 text-xs">
+              <div class="flex items-center gap-1.5">
+                <span class="px-1.5 py-0.5 rounded font-medium ${n.impactType === "warn" ? "warn-badge" : "soft-badge"}">${escapeHtml(n.impact)}</span>
+                <span class="px-1.5 py-0.5 rounded neutral-badge">${escapeHtml(n.category)}</span>
+              </div>
+              <span class="font-medium ${dirClass(n.sentDir)}">${escapeHtml(n.sentiment)}</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold text-[var(--foreground)] leading-snug">${escapeHtml(n.title)}</h3>
+            <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${escapeHtml(n.summary)}</p>
+          </div>
+          <div class="pt-2.5 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+            <span class="font-mono text-[var(--foreground)]">${escapeHtml(n.tickers)}</span>
+            <span>${escapeHtml(n.source)}</span>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function renderMovers() {
+      const renderRows = (items, isUp) => items.map(item => `
+        <button type="button" data-search-ticker="${escapeHtml(item.ticker)}" class="ticker-search-btn w-full text-left flex items-center justify-between gap-3 rounded-lg bg-[var(--background)] border border-[var(--border)] px-3 py-2.5 card-hover cursor-pointer" title="搜尋 ${escapeHtml(item.ticker)} 相關新聞">
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <span class="font-mono font-bold text-xs text-[var(--foreground)]">${escapeHtml(item.ticker)}</span>
+              <span class="text-xs font-medium text-[var(--foreground)] truncate">${escapeHtml(item.name)}</span>
+            </div>
+            <div class="text-xs text-[var(--muted-foreground)] truncate mt-0.5">${escapeHtml(item.reason)}</div>
+          </div>
+          <div class="text-right shrink-0 tabular-nums">
+            <div class="text-xs font-semibold text-[var(--foreground)]">${escapeHtml(item.price)}</div>
+            <div class="text-xs font-bold ${isUp ? "mkt-up-text" : "mkt-down-text"}">${escapeHtml(item.pct)}</div>
+          </div>
+        </button>
+      `).join("");
+
+      document.getElementById("gainers-list").innerHTML = renderRows(state.data.gainers, true);
+      document.getElementById("losers-list").innerHTML = renderRows(state.data.losers, false);
+
+      document.getElementById("cross-asset-tbody").innerHTML = state.data.crossAssets.map(row => `
+        <tr class="cursor-pointer hover:opacity-85 transition-opacity" data-filter-cat="地緣與油金">
+          <td class="py-2.5 pr-3 font-medium text-[var(--foreground)] whitespace-nowrap">${escapeHtml(row.name)}</td>
+          <td class="py-2.5 px-3 text-right font-mono tabular-nums text-[var(--foreground)] whitespace-nowrap">${escapeHtml(row.level)}</td>
+          <td class="py-2.5 px-3 text-right font-mono tabular-nums font-semibold ${dirClass(row.dir)} whitespace-nowrap">${escapeHtml(row.pct)}</td>
+          <td class="py-2.5 pl-3 text-[var(--muted-foreground)]">${escapeHtml(row.note)}</td>
+        </tr>
+      `).join("");
+    }
+
+    function renderCalendar() {
+      document.getElementById("calendar-list").innerHTML = state.data.calendar.map(c => {
+        const badgeCls = c.impact === "極高" ? "mkt-down-bg" : c.impact === "高" ? "warn-badge" : "neutral-badge";
+        return `
+          <div class="rounded-xl bg-[var(--card)] border border-[var(--border)] p-4 flex flex-col sm:flex-row sm:items-center gap-3">
+            <div class="sm:w-44 shrink-0 space-y-0.5 text-xs">
+              <div class="font-semibold text-[var(--foreground)]">${escapeHtml(c.day)}</div>
+              <div class="font-mono tabular-nums text-[var(--primary)] font-semibold">${escapeHtml(c.timeHKT)}</div>
+              <div class="font-mono tabular-nums text-[var(--muted-foreground)]">${escapeHtml(c.timeET)}</div>
+            </div>
+            <div class="flex-1 min-w-0 space-y-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2 py-0.5 rounded text-xs font-semibold ${badgeCls}">${escapeHtml(c.impact)}</span>
+                <span class="text-sm font-semibold text-[var(--foreground)]">${escapeHtml(c.event)}</span>
+              </div>
+              <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">${escapeHtml(c.detail)}</p>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderScheduleGrid() {
+      const info = getCurrentSlotInfo();
+      document.getElementById("schedule-grid").innerHTML = SCHEDULE_SLOTS.map(s => {
+        const active = s.h === info.slotHour;
+        return `
+          <div class="rounded-lg border p-2.5 space-y-0.5 ${active ? "border-[var(--primary)] soft-badge" : "bg-[var(--background)] border-[var(--border)] text-[var(--muted-foreground)]"}">
+            <div class="font-mono font-bold tabular-nums ${active ? "" : "text-[var(--foreground)]"}">${String(s.h).padStart(2, "0")}:00 HKT</div>
+            <div class="truncate">${escapeHtml(s.label)}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderUpdateLogs() {
+      const el = document.getElementById("update-log-list");
+      el.innerHTML = state.logs.map(l => `
+        <div class="py-2.5 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3">
+          <span class="font-mono tabular-nums text-[var(--muted-foreground)] shrink-0">${escapeHtml(l.time)}</span>
+          <span class="px-1.5 py-0.5 rounded neutral-badge shrink-0 w-fit">${escapeHtml(l.mode)}</span>
+          <span class="text-[var(--foreground)]">${escapeHtml(l.msg)}</span>
+        </div>
+      `).join("");
+    }
+
+    function renderAll() {
+      document.getElementById("exec-summary").textContent = state.data.execSummary;
+      document.getElementById("api-url-input").value = state.apiUrl;
+      renderHeaderControls();
+      renderIndices();
+      renderYieldCurve();
+      renderAsiaStrip();
+      renderOverviewNews();
+      renderCategories();
+      renderFullNews();
+      renderMovers();
+      renderCalendar();
+      renderScheduleGrid();
+      renderUpdateLogs();
+    }
+
+    // Modal
+    window.openNewsModal = function (id) {
+      const n = state.data.news.find(item => item.id === id);
+      if (!n) return;
+      document.getElementById("modal-badges").innerHTML = `
+        <span class="px-2 py-0.5 rounded font-medium ${n.impactType === "warn" ? "warn-badge" : "soft-badge"}">${escapeHtml(n.impact)}</span>
+        <span class="px-2 py-0.5 rounded neutral-badge">${escapeHtml(n.category)}</span>
+        <span class="px-2 py-0.5 rounded font-medium ${dirBgClass(n.sentDir)}">${escapeHtml(n.sentiment)}</span>
+      `;
+      document.getElementById("modal-title").textContent = n.title;
+      document.getElementById("modal-body").textContent = n.detail;
+      document.getElementById("modal-impact").textContent = n.marketImpact;
+      document.getElementById("modal-meta").textContent = `${n.time} · 來源：${n.source}`;
+      document.getElementById("modal-tickers").textContent = n.tickers;
+      document.getElementById("news-modal").classList.remove("hidden");
+    };
+
+    function closeModal() {
+      document.getElementById("news-modal").classList.add("hidden");
+    }
+
+    // Tab switching
+    function switchTab(tabName) {
+      state.activeTab = tabName;
+      document.querySelectorAll(".tab-btn").forEach(b => {
+        const isActive = b.dataset.tab === tabName;
+        b.classList.toggle("tab-active", isActive);
+        b.classList.toggle("tab-idle", !isActive);
+      });
+      document.querySelectorAll(".tab-panel").forEach(p => {
+        p.classList.toggle("hidden", p.id !== `tab-${tabName}`);
+      });
+    }
+
+    // Refresh Logic (attempts user API endpoint if set; otherwise safely keeps verified snapshot)
+    async function performRefresh(isAuto = false) {
+      const icon = document.getElementById("refresh-icon");
+      icon.classList.remove("spin-once");
+      void icon.offsetWidth;
+      icon.classList.add("spin-once");
+
+      if (state.apiUrl) {
+        try {
+          const controller = new AbortController();
+          const timer = setTimeout(() => controller.abort(), 5000);
+          const res = await fetch(state.apiUrl, { signal: controller.signal, cache: "no-store" });
+          clearTimeout(timer);
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const payload = await res.json();
+          if (payload && Array.isArray(payload.news) && Array.isArray(payload.usIndices)) {
+            state.data = payload;
+            state.data.sourceMode = "即時連線更新";
+            renderAll();
+            addLog(isAuto ? "自動更新" : "手動更新", `已由 ${state.apiUrl} 成功抓取最新快報。`);
+            document.getElementById("api-status-msg").textContent = `連線成功 · 上次同步 ${formatHKT(getHKTNow())}`;
+            showToast("已成功更新即時市場快報");
+            return;
+          }
+        } catch (err) {
+          addLog(isAuto ? "自動更新" : "手動更新", `本機端點未能連線（${err.message}），維持已核實快報。`);
+          document.getElementById("api-status-msg").textContent = `未能連線端點（${err.message}），維持現有核實快報。`;
+          showToast("未能連線即時端點，已保留最新核實快報");
+          renderHeaderControls();
+          return;
+        }
+      }
+
+      addLog(isAuto ? "自動檢視" : "手動檢視", "目前使用內置核實快報；於本機執行 update_brief.py 即可每 3 小時自動拉取真即時新聞。");
+      renderHeaderControls();
+      renderScheduleGrid();
+      if (!isAuto) showToast("已檢查更新：目前顯示 2026-12-22 核實快報（可於設定連接自動腳本）");
+    }
+
+    // Copy Morning Brief text (WhatsApp / Telegram ready)
+    async function copyMorningSummary() {
+      const lines = [
+        `【環球經濟晨早快報 · ${state.data.updatedAt}】`,
+        `昨晚美股（${state.data.usSessionDate}）：`,
+        ...state.data.usIndices.slice(0, 5).map(i => `• ${i.name}：${i.price} (${i.pct})`),
+        `• 10年期美債息：5.02%｜DXY：106.18｜期金：$3,635.70｜WTI：$81.80`,
+        ``,
+        `昨晚關鍵重點：`,
+        ...state.data.news.slice(0, 4).map((n, idx) => `${idx + 1}. ${n.title}`),
+        ``,
+        `焦點預告：週三晚 21:30 HKT 美國核心 PCE 及 Q3 GDP 終值`
+      ].join("\n");
+
+      try {
+        await navigator.clipboard.writeText(lines);
+        showToast("已複製晨早摘要，可直接貼到 WhatsApp / Telegram");
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = lines;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast("已複製晨早摘要");
+      }
+    }
+
+    const INDEX_DETAILS = {
+      SPX: {
+        title: "標普 500 指數 (S&P 500)",
+        detail: "昨晚收報 7,349.16（+47.83 / +0.66%），連升第 4 個交易日，並創 2025 年 4 月以來最大四日升幅。",
+        impact: "本月累升 +0.06%、年初至今 +7.36%，距 10 月 6 日 52 週收市高位 7,818.93 仍低 6.01%。追蹤 44 隻重磅股中有 27 隻上升，反映資金面回暖。",
+        source: "S&P Dow Jones Indices / AP News / CEO Economy",
+        tickers: "SPX · SPY · 週三聚焦 Core PCE"
+      },
+      DJI: {
+        title: "道瓊斯工業平均指數 (Dow Jones)",
+        detail: "昨晚收報 49,799.83（+225.20 / +0.45%），連升 4 日，再度逼近 50,000 點心理關口。",
+        impact: "本月累跌 -2.01%、年初至今 +3.61%，距 8 月 5 日高位 54,349.12 低 8.37%。受波音（+3.10%）等工業大型股造好帶動。",
+        source: "S&P Dow Jones Indices / AP News",
+        tickers: "DJI · DIA · BA"
+      },
+      IXIC: {
+        title: "納斯達克綜合指數 (Nasdaq Composite)",
+        detail: "昨晚收報 25,017.28（+129.10 / +0.52%），連升 4 日並重上 25,000 點關口。",
+        impact: "本月累升 +2.20%、年初至今 +7.64%，距 10 月 6 日高位 27,599.79 低 9.36%。科網平台股 Alphabet、Netflix、Amazon 強勢抵銷晶片股壓力。",
+        source: "Nasdaq / AP News / CEO Economy",
+        tickers: "IXIC · QQQ · GOOGL · NFLX · AMZN"
+      },
+      RUT: {
+        title: "羅素 2000 小盤股指數 (Russell 2000)",
+        detail: "昨晚收報 2,695.66（+8.49 / +0.32%），同步連升第 4 日。",
+        impact: "本月累跌 -2.02%、年初至今 +8.61%，距 8 月 14 日高位 3,068.42 低 12.15%。高息環境（2Y 美債 4.86%）令中小股反彈幅度略遜大盤。",
+        source: "FTSE Russell / CEO Economy",
+        tickers: "RUT · IWM"
+      },
+      SOX: {
+        title: "費城半導體指數 (PHLX Semiconductor)",
+        detail: "昨晚逆市收報 10,125.62（-68.79 / -0.67%），終止前一日升勢，為昨晚主要指數中唯一收跌。",
+        impact: "主因美國眾議院以 331–0 通過 AI 晶片出口管制新法，設備股 AMAT (-3.20%)、LRCX (-3.07%) 領跌；惟本月仍升 +7.28%、年初至今飆 +42.95%。",
+        source: "Nasdaq / CEO Economy / AP News",
+        tickers: "SOX · AMAT · LRCX · QCOM · AMD · NVDA"
+      },
+      VIX: {
+        title: "Cboe 恐慌指數 (VIX)",
+        detail: "昨晚收報 17.00（-0.39 / -2.24%），連續第 4 日回落，市場短線避險情緒明顯緩和。",
+        impact: "本月累跌 -22.59%，較 11 月 20 日高位 35.89 大幅回落 52.63%。惟聖誕週交投淡靜，週三晚 PCE 公佈前後仍須留意波幅反彈。",
+        source: "Cboe Global Markets / CEO Economy",
+        tickers: "VIX · 期權波動率指標"
+      }
+    };
+
+    function openIndexModal(symbol) {
+      const idx = state.data.usIndices.find(i => i.symbol === symbol);
+      if (!idx) return;
+      const meta = INDEX_DETAILS[symbol] || {
+        title: `${idx.name} (${idx.symbol})`,
+        detail: `最新收報 ${idx.price}（${idx.change} / ${idx.pct}）。`,
+        impact: idx.note || "已同步最新指數數據。",
+        source: "即時更新數據源",
+        tickers: idx.symbol
+      };
+      document.getElementById("modal-badges").innerHTML = `
+        <span class="px-2 py-0.5 rounded font-medium soft-badge">美股指數</span>
+        <span class="px-2 py-0.5 rounded font-semibold tabular-nums ${dirBgClass(idx.dir, idx.invertGood)}">${escapeHtml(idx.price)} (${escapeHtml(idx.pct)})</span>
+      `;
+      document.getElementById("modal-title").textContent = meta.title;
+      document.getElementById("modal-body").textContent = meta.detail;
+      document.getElementById("modal-impact").textContent = meta.impact;
+      document.getElementById("modal-meta").textContent = `${state.data.usSessionDate} · 來源：${meta.source}`;
+      document.getElementById("modal-tickers").textContent = meta.tickers;
+      document.getElementById("news-modal").classList.remove("hidden");
+    }
+
+    // Wire events (delegated for CSP safety & dynamically rendered cards)
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.tab));
+    });
+    document.querySelectorAll(".goto-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchTab(btn.dataset.goto));
+    });
+
+    document.addEventListener("click", e => {
+      const newsEl = e.target.closest("[data-news-id]");
+      if (newsEl) {
+        window.openNewsModal(newsEl.dataset.newsId);
+        return;
+      }
+      const idxEl = e.target.closest("[data-index-symbol]");
+      if (idxEl) {
+        openIndexModal(idxEl.dataset.indexSymbol);
+        return;
+      }
+      const catEl = e.target.closest("[data-filter-cat]");
+      if (catEl) {
+        state.activeCategory = catEl.dataset.filterCat;
+        state.searchQuery = "";
+        document.getElementById("news-search").value = "";
+        switchTab("news");
+        renderCategories();
+        renderFullNews();
+        showToast(`已篩選「${state.activeCategory}」新聞`);
+        return;
+      }
+      const tickerEl = e.target.closest("[data-search-ticker]");
+      if (tickerEl) {
+        const ticker = tickerEl.dataset.searchTicker;
+        state.activeCategory = "全部";
+        state.searchQuery = ticker;
+        document.getElementById("news-search").value = ticker;
+        switchTab("news");
+        renderCategories();
+        renderFullNews();
+        showToast(`已搜尋「${ticker}」相關新聞`);
+      }
+    });
+
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        closeModal();
+        return;
+      }
+      if (e.key === "Enter" || e.key === " ") {
+        const newsEl = e.target.closest("[data-news-id]");
+        if (newsEl) {
+          e.preventDefault();
+          window.openNewsModal(newsEl.dataset.newsId);
+        }
+      }
+    });
+
+    document.getElementById("news-search").addEventListener("input", e => {
+      state.searchQuery = e.target.value;
+      renderFullNews();
+    });
+    document.getElementById("refresh-btn").addEventListener("click", () => performRefresh(false));
+    document.getElementById("toggle-auto-btn").addEventListener("click", () => {
+      state.autoRefresh = !state.autoRefresh;
+      safeStorage.set("gm_auto_refresh", String(state.autoRefresh));
+      renderHeaderControls();
+      showToast(state.autoRefresh ? "已開啟每 3 小時自動更新倒數" : "已暫停自動更新");
+    });
+    document.getElementById("scheme-btn").addEventListener("click", () => {
+      state.scheme = state.scheme === "us" ? "hk" : "us";
+      safeStorage.set("gm_color_scheme", state.scheme);
+      document.body.setAttribute("data-scheme", state.scheme);
+      renderHeaderControls();
+      showToast(state.scheme === "us" ? "已切換為美股慣例（綠升紅跌）" : "已切換為港股慣例（紅升綠跌）");
+    });
+    document.getElementById("copy-brief-btn").addEventListener("click", copyMorningSummary);
+    document.getElementById("save-api-btn").addEventListener("click", () => {
+      state.apiUrl = document.getElementById("api-url-input").value.trim();
+      safeStorage.set("gm_api_url", state.apiUrl);
+      performRefresh(false);
+    });
+    document.getElementById("reset-log-btn").addEventListener("click", () => {
+      safeStorage.remove("gm_auto_refresh");
+      safeStorage.remove("gm_color_scheme");
+      safeStorage.remove("gm_api_url");
+      safeStorage.remove("gm_update_logs");
+      state.autoRefresh = true;
+      state.scheme = "us";
+      state.apiUrl = "";
+      state.logs = [{ time: formatHKT(getHKTNow()), mode: "重置", msg: "已恢復預設設定與核實快報。" }];
+      document.body.setAttribute("data-scheme", "us");
+      renderAll();
+      showToast("已重置本地偏好設定");
+    });
+    document.getElementById("modal-close").addEventListener("click", closeModal);
+    document.getElementById("modal-backdrop").addEventListener("click", closeModal);
+
+    // Live 3-hour slot timer
+    let lastSlotHour = getCurrentSlotInfo().slotHour;
+    setInterval(() => {
+      const info = getCurrentSlotInfo();
+      renderHeaderControls();
+      if (state.autoRefresh && info.slotHour !== lastSlotHour) {
+        lastSlotHour = info.slotHour;
+        performRefresh(true);
+      }
+    }, 1000);
+
+    // Auto-detect ./brief_data.json when deployed on GitHub Pages / local HTTP server
+    const isHttpHosted = /^https?:$/i.test(window.location.protocol);
+    if (isHttpHosted && !state.apiUrl) {
+      state.apiUrl = "./brief_data.json";
+    }
+
+    // Init
+    renderAll();
+    if (isHttpHosted) {
+      performRefresh(true);
+    }
+  </script>
+</body>
+</html>
