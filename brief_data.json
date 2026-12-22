@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22 14:54 HKT",
+  "updatedAt": "2026-12-22 17:46 HKT",
   "usSessionDate": "2026-12-22",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-22 14:54 HKT）：標普 500 報 7,349.16（+0.66%）、道指報 49,799.83（+0.45%）、納指報 25,017.28（+0.52%）。共整理 8 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-22 17:46 HKT）：標普 500 報 7,349.16（+0.66%）、道指報 49,799.83（+0.45%）、納指報 25,017.28（+0.52%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -57,10 +57,10 @@
     {
       "symbol": "VIX",
       "name": "VIX 恐慌指數",
-      "price": "17.00",
-      "change": "-0.39",
-      "pct": "-2.24%",
-      "dir": "down",
+      "price": "17.49",
+      "change": "+0.49",
+      "pct": "+2.88%",
+      "dir": "up",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": true
     }
@@ -90,10 +90,10 @@
   "asiaIndices": [
     {
       "name": "恒生指數 HSI",
-      "price": "22,238.74",
-      "pct": "+0.11%",
+      "price": "22,230.68",
+      "pct": "+0.07%",
       "dir": "up",
-      "note": "+23.94 點"
+      "note": "+15.88 點"
     },
     {
       "name": "日經 225",
@@ -111,10 +111,10 @@
     },
     {
       "name": "歐洲 STOXX 600",
-      "price": "647.10",
-      "pct": "+0.52%",
+      "price": "651.53",
+      "pct": "+0.68%",
       "dir": "up",
-      "note": "+3.37 點"
+      "note": "+4.43 點"
     }
   ],
   "gainers": [
@@ -194,57 +194,57 @@
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.30",
-      "pct": "+0.13%",
-      "dir": "up",
-      "note": "Yahoo Finance 最新報價"
-    },
-    {
-      "name": "歐元 / 美元",
-      "level": "1.0680",
-      "pct": "-0.01%",
-      "dir": "down",
-      "note": "Yahoo Finance 最新報價"
-    },
-    {
-      "name": "美元 / 日圓",
-      "level": "161.60",
+      "level": "106.10",
       "pct": "-0.06%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
+      "name": "歐元 / 美元",
+      "level": "1.0717",
+      "pct": "+0.34%",
+      "dir": "up",
+      "note": "Yahoo Finance 最新報價"
+    },
+    {
+      "name": "美元 / 日圓",
+      "level": "161.47",
+      "pct": "-0.14%",
+      "dir": "down",
+      "note": "Yahoo Finance 最新報價"
+    },
+    {
       "name": "紐約期金",
-      "level": "$3,613.50",
-      "pct": "-0.62%",
+      "level": "$3,607.30",
+      "pct": "-0.79%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$41.73",
-      "pct": "-0.47%",
+      "level": "$41.47",
+      "pct": "-1.09%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.47",
-      "pct": "+0.91%",
+      "level": "$5.45",
+      "pct": "+0.67%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$81.47",
-      "pct": "-0.57%",
-      "dir": "down",
+      "level": "$82.50",
+      "pct": "+0.68%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$88.37",
-      "pct": "-2.47%",
+      "level": "$89.55",
+      "pct": "-1.17%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -252,6 +252,126 @@
   "news": [
     {
       "id": "rss-1",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 16:11 HKT",
+      "title": "大摩：美股牛市已重新啟動，標普500指數2027年有望上漲約19%至8700點 - AASTOCKS.com",
+      "summary": "大摩：美股牛市已重新啟動，標普500指數2027年有望上漲約19%至8700點 AASTOCKS.com",
+      "detail": "大摩：美股牛市已重新啟動，標普500指數2027年有望上漲約19%至8700點 AASTOCKS.com",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-2",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-22 13:20 HKT",
+      "title": "聯儲局對取消前瞻指引分歧大 分析料不會造成市場衝擊 - 香港電台新聞網",
+      "summary": "聯儲局對取消前瞻指引分歧大 分析料不會造成市場衝擊 香港電台新聞網",
+      "detail": "聯儲局對取消前瞻指引分歧大 分析料不會造成市場衝擊 香港電台新聞網",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-3",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 10:59 HKT",
+      "title": "摩根士丹利策略師看好美股 認為標普500指數強勁上漲路徑清晰 - Yahoo 財經",
+      "summary": "摩根士丹利策略師看好美股 認為標普500指數強勁上漲路徑清晰 Yahoo 財經",
+      "detail": "摩根士丹利策略師看好美股 認為標普500指數強勁上漲路徑清晰 Yahoo 財經",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-4",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 12:39 HKT",
+      "title": "大摩：牛市已復甦看好明年底標普500指數高見8,700點美股US Stocks Quote - 外圍新聞內容Golbal News Content - AAstocks",
+      "summary": "大摩：牛市已復甦看好明年底標普500指數高見8,700點美股US Stocks Quote - 外圍新聞內容Golbal News Content AAstocks",
+      "detail": "大摩：牛市已復甦看好明年底標普500指數高見8,700點美股US Stocks Quote - 外圍新聞內容Golbal News Content AAstocks",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-5",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 05:53 HKT",
+      "title": "美股連升4日 道指高收225點 納指重上25000點 - 香港電台新聞網",
+      "summary": "美股連升4日 道指高收225點 納指重上25000點 香港電台新聞網",
+      "detail": "美股連升4日 道指高收225點 納指重上25000點 香港電台新聞網",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-6",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 11:48 HKT",
+      "title": "5家華爾街銀行預期標普500在2027年達8700點以上 歷史亦支持 - Yahoo 財經",
+      "summary": "5家華爾街銀行預期標普500在2027年達8700點以上 歷史亦支持 Yahoo 財經",
+      "detail": "5家華爾街銀行預期標普500在2027年達8700點以上 歷史亦支持 Yahoo 財經",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-7",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-22 17:22 HKT",
+      "title": "美股異動丨康卡斯特盤前漲超1% 獲多家大行上調目標價美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
+      "summary": "美股異動丨康卡斯特盤前漲超1% 獲多家大行上調目標價美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "detail": "美股異動丨康卡斯特盤前漲超1% 獲多家大行上調目標價美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-8",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "down",
+      "time": "2026-12-22 17:11 HKT",
+      "title": "美股異動丨存儲股盤前集體下跌，SK海力士、閃迪跌超4%美股 US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
+      "summary": "美股異動丨存儲股盤前集體下跌，SK海力士、閃迪跌超4%美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "detail": "美股異動丨存儲股盤前集體下跌，SK海力士、閃迪跌超4%美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-9",
       "category": "聯儲局與債息",
       "impact": "高衝擊",
       "impactType": "warn",
@@ -266,7 +386,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-2",
+      "id": "rss-10",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -281,7 +401,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-3",
+      "id": "rss-11",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -296,7 +416,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-4",
+      "id": "rss-12",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -306,66 +426,6 @@
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
       "detail": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "CNBC Markets",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-5",
-      "category": "科技與晶片",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "留意板塊波動",
-      "sentDir": "down",
-      "time": "2026-12-19 06:43 HKT",
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "detail": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "CNBC Markets",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-6",
-      "category": "聯儲局與債息",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "up",
-      "time": "2026-12-19 01:11 HKT",
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
-      "detail": "The central bank's famous \"dot plot\" faces an uncertain future.",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "CNBC Markets",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-7",
-      "category": "聯儲局與債息",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "up",
-      "time": "2026-12-19 03:54 HKT",
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "detail": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "CNBC Markets",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-8",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-17 22:30 HKT",
-      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-      "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
-      "detail": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "CNBC Markets",
       "tickers": "MACRO · US"
