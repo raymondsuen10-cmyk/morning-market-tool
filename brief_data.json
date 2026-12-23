@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-23 20:48 HKT",
+  "updatedAt": "2026-12-23 23:42 HKT",
   "usSessionDate": "2026-12-23",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-23 20:48 HKT）：標普 500 報 7,318.07（-0.42%）、道指報 49,781.23（-0.04%）、納指報 24,745.98（-1.08%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-23 23:42 HKT）：標普 500 報 7,327.45（-0.30%）、道指報 49,866.36（+0.13%）、納指報 24,823.10（-0.78%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
       "name": "標普 500",
-      "price": "7,318.07",
-      "change": "-31.09",
-      "pct": "-0.42%",
+      "price": "7,327.45",
+      "change": "-21.71",
+      "pct": "-0.30%",
       "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
@@ -17,19 +17,19 @@
     {
       "symbol": "DJI",
       "name": "道瓊斯指數",
-      "price": "49,781.23",
-      "change": "-18.60",
-      "pct": "-0.04%",
-      "dir": "down",
+      "price": "49,866.36",
+      "change": "+66.53",
+      "pct": "+0.13%",
+      "dir": "up",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
     },
     {
       "symbol": "IXIC",
       "name": "納斯達克綜合",
-      "price": "24,745.98",
-      "change": "-271.30",
-      "pct": "-1.08%",
+      "price": "24,823.10",
+      "change": "-194.18",
+      "pct": "-0.78%",
       "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
@@ -37,9 +37,9 @@
     {
       "symbol": "RUT",
       "name": "羅素 2000",
-      "price": "2,676.87",
-      "change": "-18.79",
-      "pct": "-0.70%",
+      "price": "2,670.69",
+      "change": "-24.97",
+      "pct": "-0.93%",
       "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
@@ -47,9 +47,9 @@
     {
       "symbol": "SOX",
       "name": "費城半導體",
-      "price": "9,662.64",
-      "change": "-462.99",
-      "pct": "-4.57%",
+      "price": "9,612.11",
+      "change": "-513.51",
+      "pct": "-5.07%",
       "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
@@ -57,9 +57,9 @@
     {
       "symbol": "VIX",
       "name": "VIX 恐慌指數",
-      "price": "17.23",
-      "change": "+0.23",
-      "pct": "+1.35%",
+      "price": "17.04",
+      "change": "+0.04",
+      "pct": "+0.24%",
       "dir": "up",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": true
@@ -68,23 +68,23 @@
   "yieldCurve": [
     {
       "tenor": "3M",
-      "value": 4.33,
-      "delta": "+3"
+      "value": 4.34,
+      "delta": "+4"
     },
     {
       "tenor": "5Y",
-      "value": 4.85,
-      "delta": "+0"
+      "value": 4.87,
+      "delta": "+1"
     },
     {
       "tenor": "10Y",
-      "value": 5.01,
-      "delta": "+0"
+      "value": 5.02,
+      "delta": "+1"
     },
     {
       "tenor": "30Y",
-      "value": 5.41,
-      "delta": "+1"
+      "value": 5.42,
+      "delta": "+2"
     }
   ],
   "asiaIndices": [
@@ -111,140 +111,126 @@
     },
     {
       "name": "歐洲 STOXX 600",
-      "price": "657.17",
-      "pct": "+1.56%",
+      "price": "658.80",
+      "pct": "+1.81%",
       "dir": "up",
-      "note": "+10.07 點"
+      "note": "+11.70 點"
     }
   ],
   "gainers": [
     {
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "price": "$64.90",
+      "pct": "+2.90%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
       "ticker": "META",
       "name": "Meta",
-      "price": "$732.04",
-      "pct": "+1.32%",
+      "price": "$728.64",
+      "pct": "+0.85%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
       "ticker": "AMZN",
       "name": "亞馬遜 Amazon",
-      "price": "$272.83",
-      "pct": "+1.19%",
-      "reason": "Yahoo Finance 單日變動"
-    },
-    {
-      "ticker": "NFLX",
-      "name": "Netflix",
-      "price": "$63.20",
-      "pct": "+0.21%",
-      "reason": "Yahoo Finance 單日變動"
-    },
-    {
-      "ticker": "TSLA",
-      "name": "Tesla",
-      "price": "$392.16",
-      "pct": "+0.16%",
-      "reason": "Yahoo Finance 單日變動"
-    },
-    {
-      "ticker": "MSFT",
-      "name": "微軟 Microsoft",
-      "price": "$458.91",
-      "pct": "+0.03%",
+      "price": "$270.94",
+      "pct": "+0.49%",
       "reason": "Yahoo Finance 單日變動"
     }
   ],
   "losers": [
     {
-      "ticker": "AMD",
-      "name": "AMD",
-      "price": "$475.64",
-      "pct": "-5.80%",
+      "ticker": "AMAT",
+      "name": "應用材料 AMAT",
+      "price": "$291.59",
+      "pct": "-8.23%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
       "ticker": "LRCX",
       "name": "科林研發 LRCX",
-      "price": "$180.08",
-      "pct": "-5.78%",
+      "price": "$176.09",
+      "pct": "-7.87%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
-      "ticker": "AMAT",
-      "name": "應用材料 AMAT",
-      "price": "$299.94",
-      "pct": "-5.60%",
+      "ticker": "AMD",
+      "name": "AMD",
+      "price": "$476.03",
+      "pct": "-5.73%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
-      "price": "$134.93",
-      "pct": "-4.60%",
+      "price": "$135.62",
+      "pct": "-4.11%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
-      "ticker": "AVGO",
-      "name": "博通 Broadcom",
-      "price": "$388.94",
-      "pct": "-2.71%",
+      "ticker": "QCOM",
+      "name": "高通 Qualcomm",
+      "price": "$162.37",
+      "pct": "-1.69%",
       "reason": "Yahoo Finance 單日變動"
     }
   ],
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.35",
-      "pct": "+0.18%",
+      "level": "106.43",
+      "pct": "+0.25%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0683",
-      "pct": "-0.22%",
+      "level": "1.0673",
+      "pct": "-0.31%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "161.79",
-      "pct": "+0.06%",
-      "dir": "up",
-      "note": "Yahoo Finance 最新報價"
-    },
-    {
-      "name": "紐約期金",
-      "level": "$3,611.80",
+      "level": "161.88",
       "pct": "+0.12%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
+      "name": "紐約期金",
+      "level": "$3,594.10",
+      "pct": "-0.37%",
+      "dir": "down",
+      "note": "Yahoo Finance 最新報價"
+    },
+    {
       "name": "現貨白銀",
-      "level": "$41.39",
-      "pct": "+1.01%",
+      "level": "$41.15",
+      "pct": "+0.41%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.44",
-      "pct": "+1.03%",
+      "level": "$5.43",
+      "pct": "+0.77%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$82.02",
-      "pct": "-2.75%",
+      "level": "$80.93",
+      "pct": "-4.04%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$89.01",
-      "pct": "-5.21%",
+      "level": "$87.97",
+      "pct": "-6.32%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -252,21 +238,36 @@
   "news": [
     {
       "id": "rss-1",
-      "category": "聯儲局與債息",
+      "category": "美股焦點",
       "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-23 19:40 HKT",
-      "title": "美聯儲最青睞通脹指標今晚出爐美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
-      "summary": "美聯儲最青睞通脹指標今晚出爐美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
-      "detail": "美聯儲最青睞通脹指標今晚出爐美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "time": "2026-12-23 22:49 HKT",
+      "title": "美股初段上升 - 香港電台新聞網",
+      "summary": "美股初段上升 香港電台新聞網",
+      "detail": "美股初段上升 香港電台新聞網",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-2",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "down",
+      "time": "2026-12-23 22:31 HKT",
+      "title": "美股三大指數漲跌不一，Anthropic漲超3%美股 US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
+      "summary": "美股三大指數漲跌不一，Anthropic漲超3%美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "detail": "美股三大指數漲跌不一，Anthropic漲超3%美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-3",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -281,37 +282,52 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-3",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-23 18:10 HKT",
-      "title": "AI算力出現變天訊號？美股調整後 資金已重新投入？｜莊主 - 香港01",
-      "summary": "AI算力出現變天訊號？美股調整後 資金已重新投入？｜莊主 香港01",
-      "detail": "AI算力出現變天訊號？美股調整後 資金已重新投入？｜莊主 香港01",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
       "id": "rss-4",
-      "category": "美股焦點",
+      "category": "聯儲局與債息",
       "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-23 17:22 HKT",
-      "title": "Nuveen：2027全球經濟增長保持穩健看好美股- 財經 - 香港文匯報",
-      "summary": "Nuveen：2027全球經濟增長保持穩健看好美股- 財經 香港文匯報",
-      "detail": "Nuveen：2027全球經濟增長保持穩健看好美股- 財經 香港文匯報",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "down",
+      "time": "2026-12-23 22:40 HKT",
+      "title": "美股早盤／PCE續強費半跌1%、稀土股逆漲| 全球財經| 全球 - udn",
+      "summary": "美股早盤／PCE續強費半跌1%、稀土股逆漲| 全球財經| 全球 udn",
+      "detail": "美股早盤／PCE續強費半跌1%、稀土股逆漲| 全球財經| 全球 udn",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-5",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-23 23:01 HKT",
+      "title": "美股｜美國上月PCE高於預期 道指早段升逾百點 - 香港01",
+      "summary": "美股｜美國上月PCE高於預期 道指早段升逾百點 香港01",
+      "detail": "美股｜美國上月PCE高於預期 道指早段升逾百點 香港01",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-6",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-23 23:18 HKT",
+      "title": "美股走勢丨聯儲局明年加息預期增強 惟道指升逾百點 - 信報網站",
+      "summary": "美股走勢丨聯儲局明年加息預期增強 惟道指升逾百點 信報網站",
+      "detail": "美股走勢丨聯儲局明年加息預期增強 惟道指升逾百點 信報網站",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-7",
       "category": "聯儲局與債息",
       "impact": "高衝擊",
       "impactType": "warn",
@@ -326,46 +342,16 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-6",
-      "category": "科技與晶片",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "留意板塊波動",
-      "sentDir": "up",
-      "time": "2026-12-23 08:35 HKT",
-      "title": "美股別只押AI晶片！00924年度換股洩訊號：4大產業正接棒 - Yahoo股市",
-      "summary": "美股別只押AI晶片！00924年度換股洩訊號：4大產業正接棒 Yahoo股市",
-      "detail": "美股別只押AI晶片！00924年度換股洩訊號：4大產業正接棒 Yahoo股市",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-7",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-23 17:10 HKT",
-      "title": "美股異動丨網易盤前漲近3%，重磅新遊《無限大》明年1月15日全球上線 - AASTOCKS.com",
-      "summary": "美股異動丨網易盤前漲近3%，重磅新遊《無限大》明年1月15日全球上線 AASTOCKS.com",
-      "detail": "美股異動丨網易盤前漲近3%，重磅新遊《無限大》明年1月15日全球上線 AASTOCKS.com",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
       "id": "rss-8",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
       "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-23 20:28 HKT",
-      "title": "美股盤前要點｜特朗普對芯片出口管制法案轉趨謹慎！傳SpaceX擬購約2500億美元英偉達芯片 - AASTOCKS.com",
-      "summary": "美股盤前要點｜特朗普對芯片出口管制法案轉趨謹慎！傳SpaceX擬購約2500億美元英偉達芯片 AASTOCKS.com",
-      "detail": "美股盤前要點｜特朗普對芯片出口管制法案轉趨謹慎！傳SpaceX擬購約2500億美元英偉達芯片 AASTOCKS.com",
+      "time": "2026-12-23 17:31 HKT",
+      "title": "2027倉位部署：重注美股？ - AASTOCKS.com",
+      "summary": "2027倉位部署：重注美股？ AASTOCKS.com",
+      "detail": "2027倉位部署：重注美股？ AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
