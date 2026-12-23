@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23 14:53 HKT",
+  "updatedAt": "2026-12-23 17:46 HKT",
   "usSessionDate": "2026-12-23",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-23 14:53 HKT）：標普 500 報 7,318.07（-0.42%）、道指報 49,781.23（-0.04%）、納指報 24,745.98（-1.08%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-23 17:46 HKT）：標普 500 報 7,318.07（-0.42%）、道指報 49,781.23（-0.04%）、納指報 24,745.98（-1.08%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -57,9 +57,9 @@
     {
       "symbol": "VIX",
       "name": "VIX 恐慌指數",
-      "price": "17.35",
-      "change": "+0.35",
-      "pct": "+2.06%",
+      "price": "17.31",
+      "change": "+0.31",
+      "pct": "+1.82%",
       "dir": "up",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": true
@@ -90,10 +90,10 @@
   "asiaIndices": [
     {
       "name": "恒生指數 HSI",
-      "price": "22,631.16",
-      "pct": "+1.87%",
+      "price": "22,593.49",
+      "pct": "+1.70%",
       "dir": "up",
-      "note": "+416.36 點"
+      "note": "+378.69 點"
     },
     {
       "name": "日經 225",
@@ -111,10 +111,10 @@
     },
     {
       "name": "歐洲 STOXX 600",
-      "price": "650.54",
-      "pct": "+0.53%",
+      "price": "655.04",
+      "pct": "+1.23%",
       "dir": "up",
-      "note": "+3.44 點"
+      "note": "+7.94 點"
     }
   ],
   "gainers": [
@@ -194,57 +194,57 @@
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.32",
-      "pct": "+0.15%",
+      "level": "106.24",
+      "pct": "+0.08%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0679",
-      "pct": "-0.26%",
+      "level": "1.0689",
+      "pct": "-0.16%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "161.65",
-      "pct": "-0.03%",
-      "dir": "down",
+      "level": "161.75",
+      "pct": "+0.04%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,607.20",
-      "pct": "-0.00%",
-      "dir": "down",
+      "level": "$3,621.50",
+      "pct": "+0.39%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$41.06",
-      "pct": "+0.20%",
+      "level": "$41.52",
+      "pct": "+1.33%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.43",
-      "pct": "+0.81%",
+      "level": "$5.45",
+      "pct": "+1.16%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$83.61",
-      "pct": "-0.87%",
+      "level": "$81.83",
+      "pct": "-2.98%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$90.31",
-      "pct": "-3.82%",
+      "level": "$88.50",
+      "pct": "-5.75%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -267,21 +267,36 @@
     },
     {
       "id": "rss-2",
-      "category": "聯儲局與債息",
+      "category": "美股焦點",
       "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-23 10:27 HKT",
-      "title": "《大行》花旗：2027年外匯展望鷹派聯儲局及AI建設動能料續支持美元財經新聞Financial News - AASTOCKS.com",
-      "summary": "《大行》花旗：2027年外匯展望鷹派聯儲局及AI建設動能料續支持美元財經新聞Financial News AASTOCKS.com",
-      "detail": "《大行》花旗：2027年外匯展望鷹派聯儲局及AI建設動能料續支持美元財經新聞Financial News AASTOCKS.com",
+      "time": "2026-12-23 17:10 HKT",
+      "title": "美股異動丨網易盤前漲近3%，重磅新遊《無限大》明年1月15日全球上線 - AASTOCKS.com",
+      "summary": "美股異動丨網易盤前漲近3%，重磅新遊《無限大》明年1月15日全球上線 AASTOCKS.com",
+      "detail": "美股異動丨網易盤前漲近3%，重磅新遊《無限大》明年1月15日全球上線 AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-3",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-23 17:22 HKT",
+      "title": "Nuveen：2027全球經濟增長保持穩健看好美股- 財經 - 香港文匯報",
+      "summary": "Nuveen：2027全球經濟增長保持穩健看好美股- 財經 香港文匯報",
+      "detail": "Nuveen：2027全球經濟增長保持穩健看好美股- 財經 香港文匯報",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-4",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -296,7 +311,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-4",
+      "id": "rss-5",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -311,46 +326,31 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-5",
-      "category": "科技與晶片",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "留意板塊波動",
-      "sentDir": "down",
-      "time": "2026-12-23 05:22 HKT",
-      "title": "美股走勢丨納指收市跌1.08% 輝達Anthropic捱沽 - 信報網站",
-      "summary": "美股走勢丨納指收市跌1.08% 輝達Anthropic捱沽 信報網站",
-      "detail": "美股走勢丨納指收市跌1.08% 輝達Anthropic捱沽 信報網站",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
       "id": "rss-6",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
       "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-23 07:10 HKT",
-      "title": "強勢反彈丨精選美股ETF 迎接反彈浪|香港經濟日報 - 香港經濟日報HKET",
-      "summary": "強勢反彈丨精選美股ETF 迎接反彈浪|香港經濟日報 香港經濟日報HKET",
-      "detail": "強勢反彈丨精選美股ETF 迎接反彈浪|香港經濟日報 香港經濟日報HKET",
+      "time": "2026-12-23 17:04 HKT",
+      "title": "美股異動｜SpaceX盤前漲超1%，星艦首次實現飛船和助推器雙回收 - AASTOCKS.com",
+      "summary": "美股異動｜SpaceX盤前漲超1%，星艦首次實現飛船和助推器雙回收 AASTOCKS.com",
+      "detail": "美股異動｜SpaceX盤前漲超1%，星艦首次實現飛船和助推器雙回收 AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-7",
-      "category": "亞太與港股",
-      "impact": "中衝擊",
-      "impactType": "soft",
-      "sentiment": "亞太資金動向",
+      "category": "科技與晶片",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "留意板塊波動",
       "sentDir": "up",
-      "time": "2026-12-23 08:50 HKT",
-      "title": "開市焦點．一圖看清｜美股終止四連升 港股料輕微高開 - TVB",
-      "summary": "開市焦點．一圖看清｜美股終止四連升 港股料輕微高開 TVB",
-      "detail": "開市焦點．一圖看清｜美股終止四連升 港股料輕微高開 TVB",
+      "time": "2026-12-23 10:18 HKT",
+      "title": "今日我咁睇｜納指挫逾1%晶片股急瀉 美股弱反利港股 恒指或趁成交淡靜反彈｜小編苟豪 - Yahoo 財經",
+      "summary": "今日我咁睇｜納指挫逾1%晶片股急瀉 美股弱反利港股 恒指或趁成交淡靜反彈｜小編苟豪 Yahoo 財經",
+      "detail": "今日我咁睇｜納指挫逾1%晶片股急瀉 美股弱反利港股 恒指或趁成交淡靜反彈｜小編苟豪 Yahoo 財經",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
@@ -362,10 +362,10 @@
       "impactType": "soft",
       "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-23 07:54 HKT",
-      "title": "美股期貨上漲特朗普據報對芯片出口管制法案持謹慎態度美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
-      "summary": "美股期貨上漲特朗普據報對芯片出口管制法案持謹慎態度美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
-      "detail": "美股期貨上漲特朗普據報對芯片出口管制法案持謹慎態度美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "time": "2026-12-23 17:36 HKT",
+      "title": "美股異動丨MasTec盤前漲2.8%，完成2.5億美元回購後再獲2.5億新額度 - AASTOCKS.com",
+      "summary": "美股異動丨MasTec盤前漲2.8%，完成2.5億美元回購後再獲2.5億新額度 AASTOCKS.com",
+      "detail": "美股異動丨MasTec盤前漲2.8%，完成2.5億美元回購後再獲2.5億新額度 AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
