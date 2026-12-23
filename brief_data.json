@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-23 08:48 HKT",
+  "updatedAt": "2026-12-23 11:44 HKT",
   "usSessionDate": "2026-12-23",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-23 08:48 HKT）：標普 500 報 7,349.16（+0.66%）、道指報 49,799.80（+0.45%）、納指報 24,745.98（-1.08%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-23 11:44 HKT）：標普 500 報 7,318.07（-0.42%）、道指報 49,781.23（-0.04%）、納指報 24,745.98（-1.08%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
       "name": "標普 500",
-      "price": "7,349.16",
-      "change": "+47.83",
-      "pct": "+0.66%",
-      "dir": "up",
+      "price": "7,318.07",
+      "change": "-31.09",
+      "pct": "-0.42%",
+      "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
     },
     {
       "symbol": "DJI",
       "name": "道瓊斯指數",
-      "price": "49,799.80",
-      "change": "+225.17",
-      "pct": "+0.45%",
-      "dir": "up",
+      "price": "49,781.23",
+      "change": "-18.60",
+      "pct": "-0.04%",
+      "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
     },
@@ -90,24 +90,24 @@
   "asiaIndices": [
     {
       "name": "恒生指數 HSI",
-      "price": "22,230.68",
-      "pct": "+0.07%",
+      "price": "22,725.68",
+      "pct": "+2.30%",
       "dir": "up",
-      "note": "+15.88 點"
+      "note": "+510.88 點"
     },
     {
       "name": "日經 225",
-      "price": "60,828.66",
-      "pct": "-0.99%",
+      "price": "60,341.97",
+      "pct": "-1.79%",
       "dir": "down",
-      "note": "-610.10 點"
+      "note": "-1,096.79 點"
     },
     {
       "name": "韓國 KOSPI",
-      "price": "5,288.71",
-      "pct": "-0.03%",
+      "price": "5,200.37",
+      "pct": "-1.70%",
       "dir": "down",
-      "note": "-1.63 點"
+      "note": "-89.97 點"
     },
     {
       "name": "歐洲 STOXX 600",
@@ -194,58 +194,58 @@
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.13",
-      "pct": "-0.03%",
-      "dir": "down",
+      "level": "106.20",
+      "pct": "+0.04%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0704",
-      "pct": "-0.02%",
+      "level": "1.0694",
+      "pct": "-0.12%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "161.54",
-      "pct": "-0.10%",
+      "level": "161.63",
+      "pct": "-0.04%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,617.10",
-      "pct": "-0.52%",
-      "dir": "down",
+      "level": "$3,613.00",
+      "pct": "+0.16%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$41.73",
-      "pct": "-0.48%",
-      "dir": "down",
+      "level": "$41.39",
+      "pct": "+1.01%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.49",
-      "pct": "+1.33%",
+      "level": "$5.45",
+      "pct": "+1.12%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$84.28",
-      "pct": "+2.86%",
-      "dir": "up",
+      "level": "$83.94",
+      "pct": "-0.47%",
+      "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$91.31",
-      "pct": "+0.77%",
-      "dir": "up",
+      "level": "$90.76",
+      "pct": "-3.34%",
+      "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
   ],
@@ -297,6 +297,21 @@
     },
     {
       "id": "rss-4",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-23 10:48 HKT",
+      "title": "moomoo 美股週三前瞻 - Moomoo",
+      "summary": "moomoo 美股週三前瞻 Moomoo",
+      "detail": "moomoo 美股週三前瞻 Moomoo",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-5",
       "category": "科技與晶片",
       "impact": "高衝擊",
       "impactType": "warn",
@@ -311,37 +326,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-5",
-      "category": "地緣與油金",
-      "impact": "中衝擊",
-      "impactType": "warn",
-      "sentiment": "商品風險溢價",
-      "sentDir": "down",
-      "time": "2026-12-23 07:48 HKT",
-      "title": "美股下跌，AI與戰爭擔憂再起 - 华尔街日报中文网",
-      "summary": "美股下跌，AI與戰爭擔憂再起 华尔街日报中文网",
-      "detail": "美股下跌，AI與戰爭擔憂再起 华尔街日报中文网",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
       "id": "rss-6",
-      "category": "科技與晶片",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "留意板塊波動",
-      "sentDir": "down",
-      "time": "2026-12-23 06:23 HKT",
-      "title": "晶片股受壓美股結束連續四日升勢 納指跌幅最大 - TVB",
-      "summary": "晶片股受壓美股結束連續四日升勢 納指跌幅最大 TVB",
-      "detail": "晶片股受壓美股結束連續四日升勢 納指跌幅最大 TVB",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-7",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -356,16 +341,31 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-8",
-      "category": "美股焦點",
+      "id": "rss-7",
+      "category": "科技與晶片",
       "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "down",
-      "time": "2026-12-22 22:47 HKT",
-      "title": "美股初段個別發展 納指跌逾1% - 香港電台新聞網",
-      "summary": "美股初段個別發展 納指跌逾1% 香港電台新聞網",
-      "detail": "美股初段個別發展 納指跌逾1% 香港電台新聞網",
+      "impactType": "warn",
+      "sentiment": "留意板塊波動",
+      "sentDir": "up",
+      "time": "2026-12-23 08:35 HKT",
+      "title": "美股別只押AI晶片！00924年度換股洩訊號：4大產業正接棒 - Yahoo股市",
+      "summary": "美股別只押AI晶片！00924年度換股洩訊號：4大產業正接棒 Yahoo股市",
+      "detail": "美股別只押AI晶片！00924年度換股洩訊號：4大產業正接棒 Yahoo股市",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-8",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-23 10:27 HKT",
+      "title": "《大行》花旗：2027年外匯展望鷹派聯儲局及AI建設動能料續支持美元財經新聞Financial News - AASTOCKS.com",
+      "summary": "《大行》花旗：2027年外匯展望鷹派聯儲局及AI建設動能料續支持美元財經新聞Financial News AASTOCKS.com",
+      "detail": "《大行》花旗：2027年外匯展望鷹派聯儲局及AI建設動能料續支持美元財經新聞Financial News AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
