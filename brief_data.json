@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-24 23:42 HKT",
-  "usSessionDate": "2026-12-24",
+  "updatedAt": "2026-12-25 02:38 HKT",
+  "usSessionDate": "2026-12-25",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-24 23:42 HKT）：標普 500 報 7,430.90（+0.71%）、道指報 50,494.93（+0.78%）、納指報 25,225.67（+0.79%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-25 02:38 HKT）：標普 500 報 7,430.93（+0.71%）、道指報 50,539.15（+0.86%）、納指報 25,187.15（+0.63%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
       "name": "標普 500",
-      "price": "7,430.90",
-      "change": "+52.46",
+      "price": "7,430.93",
+      "change": "+52.49",
       "pct": "+0.71%",
       "dir": "up",
       "note": "即時抓自 Yahoo Finance",
@@ -17,9 +17,9 @@
     {
       "symbol": "DJI",
       "name": "道瓊斯指數",
-      "price": "50,494.93",
-      "change": "+388.47",
-      "pct": "+0.78%",
+      "price": "50,539.15",
+      "change": "+432.69",
+      "pct": "+0.86%",
       "dir": "up",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
@@ -27,9 +27,9 @@
     {
       "symbol": "IXIC",
       "name": "納斯達克綜合",
-      "price": "25,225.67",
-      "change": "+196.71",
-      "pct": "+0.79%",
+      "price": "25,187.15",
+      "change": "+158.19",
+      "pct": "+0.63%",
       "dir": "up",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
@@ -37,9 +37,9 @@
     {
       "symbol": "RUT",
       "name": "羅素 2000",
-      "price": "2,707.21",
-      "change": "+18.43",
-      "pct": "+0.69%",
+      "price": "2,701.40",
+      "change": "+12.62",
+      "pct": "+0.47%",
       "dir": "up",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
@@ -47,19 +47,19 @@
     {
       "symbol": "SOX",
       "name": "費城半導體",
-      "price": "9,833.08",
-      "change": "+1.81",
-      "pct": "+0.02%",
-      "dir": "up",
+      "price": "9,743.25",
+      "change": "-88.02",
+      "pct": "-0.90%",
+      "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
     },
     {
       "symbol": "VIX",
       "name": "VIX 恐慌指數",
-      "price": "15.13",
-      "change": "-0.55",
-      "pct": "-3.51%",
+      "price": "14.82",
+      "change": "-0.86",
+      "pct": "-5.48%",
       "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": true
@@ -69,7 +69,7 @@
     {
       "tenor": "3M",
       "value": 4.33,
-      "delta": "+0"
+      "delta": "-1"
     },
     {
       "tenor": "5Y",
@@ -78,13 +78,13 @@
     },
     {
       "tenor": "10Y",
-      "value": 5.02,
+      "value": 5.03,
       "delta": "+0"
     },
     {
       "tenor": "30Y",
-      "value": 5.42,
-      "delta": "+0"
+      "value": 5.43,
+      "delta": "+1"
     }
   ],
   "asiaIndices": [
@@ -111,46 +111,46 @@
     },
     {
       "name": "歐洲 STOXX 600",
-      "price": "657.07",
-      "pct": "-0.00%",
-      "dir": "down",
-      "note": "-0.00 點"
+      "price": "658.61",
+      "pct": "+0.23%",
+      "dir": "up",
+      "note": "+1.54 點"
     }
   ],
   "gainers": [
     {
-      "ticker": "META",
-      "name": "Meta",
-      "price": "$739.70",
-      "pct": "+1.30%",
+      "ticker": "MSFT",
+      "name": "微軟 Microsoft",
+      "price": "$466.63",
+      "pct": "+1.40%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
       "ticker": "NFLX",
       "name": "Netflix",
-      "price": "$65.38",
-      "pct": "+0.97%",
+      "price": "$65.59",
+      "pct": "+1.30%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
       "ticker": "GOOGL",
       "name": "Alphabet",
-      "price": "$292.11",
-      "pct": "+0.93%",
+      "price": "$292.91",
+      "pct": "+1.21%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
-      "ticker": "MSFT",
-      "name": "微軟 Microsoft",
-      "price": "$464.20",
-      "pct": "+0.87%",
+      "ticker": "AAPL",
+      "name": "蘋果 Apple",
+      "price": "$345.67",
+      "pct": "+0.95%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
-      "ticker": "NVDA",
-      "name": "Nvidia",
-      "price": "$142.02",
-      "pct": "+0.86%",
+      "ticker": "META",
+      "name": "Meta",
+      "price": "$736.89",
+      "pct": "+0.91%",
       "reason": "Yahoo Finance 單日變動"
     }
   ],
@@ -158,79 +158,93 @@
     {
       "ticker": "AMAT",
       "name": "應用材料 AMAT",
-      "price": "$300.39",
-      "pct": "-0.57%",
+      "price": "$297.52",
+      "pct": "-1.52%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "price": "$481.10",
+      "pct": "-1.34%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
       "ticker": "LRCX",
       "name": "科林研發 LRCX",
-      "price": "$180.48",
-      "pct": "-0.44%",
+      "price": "$179.05",
+      "pct": "-1.23%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
       "ticker": "AVGO",
       "name": "博通 Broadcom",
-      "price": "$399.42",
-      "pct": "-0.06%",
+      "price": "$398.38",
+      "pct": "-0.32%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "price": "$393.52",
+      "pct": "-0.13%",
       "reason": "Yahoo Finance 單日變動"
     }
   ],
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.04",
-      "pct": "-0.31%",
+      "level": "106.06",
+      "pct": "-0.29%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0711",
+      "level": "1.0712",
       "pct": "+0.08%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "161.95",
-      "pct": "+0.21%",
+      "level": "161.88",
+      "pct": "+0.17%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,653.80",
-      "pct": "+0.97%",
+      "level": "$3,646.70",
+      "pct": "+0.78%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$42.83",
-      "pct": "+3.29%",
+      "level": "$42.75",
+      "pct": "+3.12%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.52",
-      "pct": "+2.04%",
+      "level": "$5.51",
+      "pct": "+1.89%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$80.78",
-      "pct": "-0.63%",
+      "level": "$80.90",
+      "pct": "-0.48%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$87.96",
-      "pct": "-2.97%",
+      "level": "$88.18",
+      "pct": "-2.72%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -273,6 +287,21 @@
       "impactType": "soft",
       "sentiment": "焦點市況",
       "sentDir": "up",
+      "time": "2026-12-25 02:19 HKT",
+      "title": "美股｜中美貿易休戰延長 道指收市升432點 - 香港01",
+      "summary": "美股｜中美貿易休戰延長 道指收市升432點 香港01",
+      "detail": "美股｜中美貿易休戰延長 道指收市升432點 香港01",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-4",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
       "time": "2026-12-24 23:11 HKT",
       "title": "美股繼續造好 三大指數全線高開 - TVB",
       "summary": "美股繼續造好 三大指數全線高開 TVB",
@@ -282,7 +311,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-4",
+      "id": "rss-5",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -297,22 +326,22 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-5",
-      "category": "科技與晶片",
+      "id": "rss-6",
+      "category": "美股焦點",
       "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "留意板塊波動",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-24 06:34 HKT",
-      "title": "道指高收325點 納指升逾1% Nvidia反彈逾4% - 香港電台新聞網",
-      "summary": "道指高收325點 納指升逾1% Nvidia反彈逾4% 香港電台新聞網",
-      "detail": "道指高收325點 納指升逾1% Nvidia反彈逾4% 香港電台新聞網",
+      "time": "2026-12-23 22:49 HKT",
+      "title": "美股初段上升 - 香港電台新聞網",
+      "summary": "美股初段上升 香港電台新聞網",
+      "detail": "美股初段上升 香港電台新聞網",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-6",
+      "id": "rss-7",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -327,33 +356,18 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-7",
-      "category": "聯儲局與債息",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "up",
-      "time": "2026-12-24 06:40 HKT",
-      "title": "美元和美債息上升 市場預期聯儲局明年繼續加息 - 香港電台新聞網",
-      "summary": "美元和美債息上升 市場預期聯儲局明年繼續加息 香港電台新聞網",
-      "detail": "美元和美債息上升 市場預期聯儲局明年繼續加息 香港電台新聞網",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
       "id": "rss-8",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
       "sentiment": "焦點市況",
-      "sentDir": "down",
-      "time": "2026-12-24 19:43 HKT",
-      "title": "美股前瞻 | 三大股指期貨齊漲 Anthropic(ANT.US)股價或創新高 稀土礦商股普跌 - AASTOCKS.com",
-      "summary": "美股前瞻 | 三大股指期貨齊漲 Anthropic(ANT.US)股價或創新高 稀土礦商股普跌 AASTOCKS.com",
-      "detail": "美股前瞻 | 三大股指期貨齊漲 Anthropic(ANT.US)股價或創新高 稀土礦商股普跌 AASTOCKS.com",
+      "sentDir": "up",
+      "time": "2026-12-25 00:34 HKT",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "detail": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
+      "source": "CNBC Markets",
       "tickers": "MACRO · US"
     },
     {
