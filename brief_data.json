@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24 08:46 HKT",
+  "updatedAt": "2026-12-24 11:45 HKT",
   "usSessionDate": "2026-12-24",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-24 08:46 HKT）：標普 500 報 7,378.44（+0.82%）、道指報 50,106.46（+0.65%）、納指報 25,028.96（+1.14%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-24 11:45 HKT）：標普 500 報 7,378.44（+0.82%）、道指報 50,106.46（+0.65%）、納指報 25,028.96（+1.14%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -90,24 +90,24 @@
   "asiaIndices": [
     {
       "name": "恒生指數 HSI",
-      "price": "22,593.49",
-      "pct": "+1.63%",
+      "price": "22,616.95",
+      "pct": "+0.10%",
       "dir": "up",
-      "note": "+362.81 點"
+      "note": "+23.46 點"
     },
     {
       "name": "日經 225",
-      "price": "60,664.14",
-      "pct": "-0.57%",
-      "dir": "down",
-      "note": "-349.46 點"
+      "price": "60,517.11",
+      "pct": "+0.53%",
+      "dir": "up",
+      "note": "+320.48 點"
     },
     {
       "name": "韓國 KOSPI",
-      "price": "5,283.09",
-      "pct": "+2.12%",
+      "price": "5,258.47",
+      "pct": "+0.67%",
       "dir": "up",
-      "note": "+109.68 點"
+      "note": "+35.03 點"
     },
     {
       "name": "歐洲 STOXX 600",
@@ -173,57 +173,57 @@
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.35",
-      "pct": "+0.23%",
-      "dir": "up",
+      "level": "106.23",
+      "pct": "-0.13%",
+      "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0678",
-      "pct": "-0.23%",
+      "level": "1.0688",
+      "pct": "-0.14%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "161.73",
-      "pct": "+0.07%",
+      "level": "161.77",
+      "pct": "+0.10%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,630.40",
-      "pct": "+0.64%",
+      "level": "$3,648.00",
+      "pct": "+0.81%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$42.16",
-      "pct": "+2.89%",
+      "level": "$42.34",
+      "pct": "+2.13%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.50",
-      "pct": "+1.99%",
+      "level": "$5.51",
+      "pct": "+1.84%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$81.19",
-      "pct": "-3.73%",
+      "level": "$81.14",
+      "pct": "-0.18%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$88.29",
-      "pct": "-5.97%",
+      "level": "$88.17",
+      "pct": "-2.74%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -246,6 +246,21 @@
     },
     {
       "id": "rss-2",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "down",
+      "time": "2026-12-24 10:27 HKT",
+      "title": "特朗普：聯儲局對美國造成的問題比中國更大促將利率降至最低美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
+      "summary": "特朗普：聯儲局對美國造成的問題比中國更大促將利率降至最低美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "detail": "特朗普：聯儲局對美國造成的問題比中國更大促將利率降至最低美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-3",
       "category": "科技與晶片",
       "impact": "高衝擊",
       "impactType": "warn",
@@ -260,22 +275,37 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-3",
+      "id": "rss-4",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
       "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-24 05:01 HKT",
-      "title": "美股收盘Neocloud、光模块/高速互联普涨，CoreWeave涨超6% - TradingView",
-      "summary": "美股收盘Neocloud、光模块/高速互联普涨，CoreWeave涨超6% TradingView",
-      "detail": "美股收盘Neocloud、光模块/高速互联普涨，CoreWeave涨超6% TradingView",
+      "time": "2026-12-24 05:18 HKT",
+      "title": "美股走勢丨道指收市升325點重越5萬關 Anthropic彈10.9% - 信報網站",
+      "summary": "美股走勢丨道指收市升325點重越5萬關 Anthropic彈10.9% 信報網站",
+      "detail": "美股走勢丨道指收市升325點重越5萬關 Anthropic彈10.9% 信報網站",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-4",
+      "id": "rss-5",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-24 07:46 HKT",
+      "title": "美股走高，AI樂觀情緒回升 - 华尔街日报中文网",
+      "summary": "美股走高，AI樂觀情緒回升 华尔街日报中文网",
+      "detail": "美股走高，AI樂觀情緒回升 华尔街日报中文网",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-6",
       "category": "聯儲局與債息",
       "impact": "高衝擊",
       "impactType": "warn",
@@ -290,61 +320,31 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-5",
-      "category": "科技與晶片",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "留意板塊波動",
-      "sentDir": "up",
-      "time": "2026-12-24 06:33 HKT",
-      "title": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% - UDN",
-      "summary": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% UDN",
-      "detail": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% UDN",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-6",
+      "id": "rss-7",
       "category": "聯儲局與債息",
       "impact": "高衝擊",
       "impactType": "warn",
       "sentiment": "宏觀利率主導",
       "sentDir": "up",
-      "time": "2026-12-23 23:18 HKT",
-      "title": "美股走勢丨聯儲局明年加息預期增強 惟道指升逾百點 - 信報網站",
-      "summary": "美股走勢丨聯儲局明年加息預期增強 惟道指升逾百點 信報網站",
-      "detail": "美股走勢丨聯儲局明年加息預期增強 惟道指升逾百點 信報網站",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-7",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-24 06:16 HKT",
-      "title": "特斯拉首次向個人客户交付Cybercab美股 US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
-      "summary": "特斯拉首次向個人客户交付Cybercab美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
-      "detail": "特斯拉首次向個人客户交付Cybercab美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "time": "2026-12-24 10:26 HKT",
+      "title": "市場押注聯儲局連續加息 PIMCO唱反調：通脹近見頂 下一次意外或是下行|香港經濟日報 - 香港經濟日報HKET",
+      "summary": "市場押注聯儲局連續加息 PIMCO唱反調：通脹近見頂 下一次意外或是下行|香港經濟日報 香港經濟日報HKET",
+      "detail": "市場押注聯儲局連續加息 PIMCO唱反調：通脹近見頂 下一次意外或是下行|香港經濟日報 香港經濟日報HKET",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-8",
-      "category": "聯儲局與債息",
+      "category": "科技與晶片",
       "impact": "高衝擊",
       "impactType": "warn",
-      "sentiment": "宏觀利率主導",
+      "sentiment": "留意板塊波動",
       "sentDir": "up",
-      "time": "2026-12-24 04:34 HKT",
-      "title": "美股｜美國上月PCE高於預期 道指早段升逾百點 - 香港01",
-      "summary": "美股｜美國上月PCE高於預期 道指早段升逾百點 香港01",
-      "detail": "美股｜美國上月PCE高於預期 道指早段升逾百點 香港01",
+      "time": "2026-12-24 06:34 HKT",
+      "title": "道指高收325點 納指升逾1% Nvidia反彈逾4% - 香港電台新聞網",
+      "summary": "道指高收325點 納指升逾1% Nvidia反彈逾4% 香港電台新聞網",
+      "detail": "道指高收325點 納指升逾1% Nvidia反彈逾4% 香港電台新聞網",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
