@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24 14:54 HKT",
+  "updatedAt": "2026-12-24 17:46 HKT",
   "usSessionDate": "2026-12-24",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-24 14:54 HKT）：標普 500 報 7,378.44（+0.82%）、道指報 50,106.46（+0.65%）、納指報 25,028.96（+1.14%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-24 17:46 HKT）：標普 500 報 7,378.44（+0.82%）、道指報 50,106.46（+0.65%）、納指報 25,028.96（+1.14%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -57,9 +57,9 @@
     {
       "symbol": "VIX",
       "name": "VIX 恐慌指數",
-      "price": "15.68",
-      "change": "-1.67",
-      "pct": "-9.63%",
+      "price": "15.61",
+      "change": "-0.07",
+      "pct": "-0.45%",
       "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": true
@@ -112,9 +112,9 @@
     {
       "name": "歐洲 STOXX 600",
       "price": "657.07",
-      "pct": "+1.00%",
-      "dir": "up",
-      "note": "+6.53 點"
+      "pct": "-0.00%",
+      "dir": "down",
+      "note": "-0.00 點"
     }
   ],
   "gainers": [
@@ -173,57 +173,57 @@
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.27",
-      "pct": "-0.09%",
+      "level": "106.34",
+      "pct": "-0.02%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0689",
-      "pct": "-0.13%",
+      "level": "1.0679",
+      "pct": "-0.22%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "161.89",
-      "pct": "+0.17%",
+      "level": "161.96",
+      "pct": "+0.22%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,670.60",
-      "pct": "+1.44%",
+      "level": "$3,667.60",
+      "pct": "+1.35%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$42.68",
-      "pct": "+2.94%",
+      "level": "$42.75",
+      "pct": "+3.11%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.54",
-      "pct": "+2.35%",
+      "level": "$5.52",
+      "pct": "+1.98%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$80.77",
-      "pct": "-0.64%",
+      "level": "$80.69",
+      "pct": "-0.74%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$87.69",
-      "pct": "-3.27%",
+      "level": "$87.81",
+      "pct": "-3.13%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -291,15 +291,15 @@
     },
     {
       "id": "rss-5",
-      "category": "科技與晶片",
+      "category": "聯儲局與債息",
       "impact": "高衝擊",
       "impactType": "warn",
-      "sentiment": "留意板塊波動",
+      "sentiment": "宏觀利率主導",
       "sentDir": "up",
-      "time": "2026-12-24 06:33 HKT",
-      "title": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% - UDN",
-      "summary": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% UDN",
-      "detail": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4% UDN",
+      "time": "2026-12-24 06:40 HKT",
+      "title": "美元和美債息上升 市場預期聯儲局明年繼續加息 - 香港電台新聞網",
+      "summary": "美元和美債息上升 市場預期聯儲局明年繼續加息 香港電台新聞網",
+      "detail": "美元和美債息上升 市場預期聯儲局明年繼續加息 香港電台新聞網",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
@@ -311,40 +311,40 @@
       "impactType": "soft",
       "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-24 07:46 HKT",
-      "title": "美股走高，AI樂觀情緒回升 - 华尔街日报中文网",
-      "summary": "美股走高，AI樂觀情緒回升 华尔街日报中文网",
-      "detail": "美股走高，AI樂觀情緒回升 华尔街日报中文网",
+      "time": "2026-12-24 17:26 HKT",
+      "title": "美股異動｜Wolfspeed盤前一度漲超3%，與美光達成6億美元戰略合作 - AASTOCKS.com",
+      "summary": "美股異動｜Wolfspeed盤前一度漲超3%，與美光達成6億美元戰略合作 AASTOCKS.com",
+      "detail": "美股異動｜Wolfspeed盤前一度漲超3%，與美光達成6億美元戰略合作 AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-7",
-      "category": "聯儲局與債息",
+      "category": "科技與晶片",
       "impact": "高衝擊",
       "impactType": "warn",
-      "sentiment": "宏觀利率主導",
+      "sentiment": "留意板塊波動",
       "sentDir": "up",
-      "time": "2026-12-24 06:27 HKT",
-      "title": "美國加息預期升溫無阻美股升勢 納指收市升逾1% - TVB",
-      "summary": "美國加息預期升溫無阻美股升勢 納指收市升逾1% TVB",
-      "detail": "美國加息預期升溫無阻美股升勢 納指收市升逾1% TVB",
+      "time": "2026-12-24 06:34 HKT",
+      "title": "道指高收325點 納指升逾1% Nvidia反彈逾4% - 香港電台新聞網",
+      "summary": "道指高收325點 納指升逾1% Nvidia反彈逾4% 香港電台新聞網",
+      "detail": "道指高收325點 納指升逾1% Nvidia反彈逾4% 香港電台新聞網",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-8",
-      "category": "聯儲局與債息",
+      "category": "美股焦點",
       "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "down",
-      "time": "2026-12-24 10:27 HKT",
-      "title": "特朗普：聯儲局對美國造成的問題比中國更大促將利率降至最低美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
-      "summary": "特朗普：聯儲局對美國造成的問題比中國更大促將利率降至最低美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
-      "detail": "特朗普：聯儲局對美國造成的問題比中國更大促將利率降至最低美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-24 17:11 HKT",
+      "title": "美股異動｜小鵬集團盤前漲近3% 機構指人形機器人年末將向規模量產推進 - AASTOCKS.com",
+      "summary": "美股異動｜小鵬集團盤前漲近3% 機構指人形機器人年末將向規模量產推進 AASTOCKS.com",
+      "detail": "美股異動｜小鵬集團盤前漲近3% 機構指人形機器人年末將向規模量產推進 AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
