@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-26 17:30 HKT",
+  "updatedAt": "2026-12-26 20:39 HKT",
   "usSessionDate": "2026-12-26",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-26 17:30 HKT）：標普 500 報 7,430.93（+0.71%）、道指報 50,539.15（+0.86%）、納指報 25,187.15（+0.63%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-26 20:39 HKT）：標普 500 報 7,430.93（+0.71%）、道指報 50,539.15（+0.86%）、納指報 25,187.15（+0.63%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -252,6 +252,21 @@
   "news": [
     {
       "id": "rss-1",
+      "category": "亞太與港股",
+      "impact": "中衝擊",
+      "impactType": "soft",
+      "sentiment": "亞太資金動向",
+      "sentDir": "up",
+      "time": "2026-12-26 19:31 HKT",
+      "title": "山西省政府與沃爾瑪中國舉行工作會談美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
+      "summary": "山西省政府與沃爾瑪中國舉行工作會談美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "detail": "山西省政府與沃爾瑪中國舉行工作會談美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-2",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -266,7 +281,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-2",
+      "id": "rss-3",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -281,7 +296,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-3",
+      "id": "rss-4",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -296,7 +311,22 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-4",
+      "id": "rss-5",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-26 17:53 HKT",
+      "title": "美股科技權重衝破40%創千禧年後新高 專家示警回檔恐相當痛苦 - Yahoo股市",
+      "summary": "美股科技權重衝破40%創千禧年後新高 專家示警回檔恐相當痛苦 Yahoo股市",
+      "detail": "美股科技權重衝破40%創千禧年後新高 專家示警回檔恐相當痛苦 Yahoo股市",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-6",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -311,22 +341,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-5",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "down",
-      "time": "2026-12-26 06:54 HKT",
-      "title": "美股連兩週收紅走高 中日股市週五聖誕交易清淡同步跌逾0.6% - Yahoo股市",
-      "summary": "美股連兩週收紅走高 中日股市週五聖誕交易清淡同步跌逾0.6% Yahoo股市",
-      "detail": "美股連兩週收紅走高 中日股市週五聖誕交易清淡同步跌逾0.6% Yahoo股市",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-6",
+      "id": "rss-7",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -341,31 +356,16 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-7",
-      "category": "聯儲局與債息",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "down",
-      "time": "2026-12-26 09:53 HKT",
-      "title": "美債破5%、VIX跌近15%！ORCL債市逼近垃圾債？｜《籌碼週誌》Issue #2 免費試讀 - vocus.cc",
-      "summary": "美債破5%、VIX跌近15%！ORCL債市逼近垃圾債？｜《籌碼週誌》Issue #2 免費試讀 vocus.cc",
-      "detail": "美債破5%、VIX跌近15%！ORCL債市逼近垃圾債？｜《籌碼週誌》Issue #2 免費試讀 vocus.cc",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
       "id": "rss-8",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
       "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-24 05:18 HKT",
-      "title": "美股走勢丨道指收市升325點重越5萬關 Anthropic彈10.9% - 信報網站",
-      "summary": "美股走勢丨道指收市升325點重越5萬關 Anthropic彈10.9% 信報網站",
-      "detail": "美股走勢丨道指收市升325點重越5萬關 Anthropic彈10.9% 信報網站",
+      "time": "2026-12-24 22:49 HKT",
+      "title": "美股三大指數初段升近1% - 香港電台新聞網",
+      "summary": "美股三大指數初段升近1% 香港電台新聞網",
+      "detail": "美股三大指數初段升近1% 香港電台新聞網",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
