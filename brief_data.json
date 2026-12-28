@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28 08:48 HKT",
+  "updatedAt": "2026-12-28 11:52 HKT",
   "usSessionDate": "2026-12-28",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-28 08:48 HKT）：標普 500 報 7,430.93（+0.71%）、道指報 50,539.15（+0.86%）、納指報 25,187.15（+0.63%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-28 11:52 HKT）：標普 500 報 7,430.93（+0.71%）、道指報 50,539.15（+0.86%）、納指報 25,187.15（+0.63%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -90,24 +90,24 @@
   "asiaIndices": [
     {
       "name": "恒生指數 HSI",
-      "price": "22,697.41",
-      "pct": "+0.46%",
-      "dir": "up",
-      "note": "+103.92 點"
+      "price": "22,462.76",
+      "pct": "-1.03%",
+      "dir": "down",
+      "note": "-234.65 點"
     },
     {
       "name": "日經 225",
-      "price": "60,058.74",
-      "pct": "-0.31%",
+      "price": "59,993.61",
+      "pct": "-0.42%",
       "dir": "down",
-      "note": "-186.30 點"
+      "note": "-251.43 點"
     },
     {
       "name": "韓國 KOSPI",
-      "price": "5,192.88",
-      "pct": "-1.02%",
+      "price": "5,189.25",
+      "pct": "-1.09%",
       "dir": "down",
-      "note": "-53.55 點"
+      "note": "-57.18 點"
     },
     {
       "name": "歐洲 STOXX 600",
@@ -194,57 +194,57 @@
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.15",
-      "pct": "+0.09%",
+      "level": "106.29",
+      "pct": "+0.21%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0703",
-      "pct": "+0.27%",
+      "level": "1.0687",
+      "pct": "+0.12%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "161.94",
-      "pct": "+0.08%",
+      "level": "162.21",
+      "pct": "+0.25%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,632.00",
-      "pct": "-0.40%",
+      "level": "$3,605.20",
+      "pct": "-1.14%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$42.73",
-      "pct": "+0.73%",
-      "dir": "up",
+      "level": "$41.96",
+      "pct": "-1.09%",
+      "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.53",
-      "pct": "+1.36%",
+      "level": "$5.47",
+      "pct": "+0.31%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$80.20",
-      "pct": "-0.90%",
+      "level": "$80.86",
+      "pct": "-0.09%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$87.39",
-      "pct": "-3.76%",
+      "level": "$88.10",
+      "pct": "-2.97%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -272,10 +272,10 @@
       "impactType": "warn",
       "sentiment": "宏觀利率主導",
       "sentDir": "up",
-      "time": "2026-12-28 05:32 HKT",
-      "title": "特朗普：美聯儲是美國的頭號敵人美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
-      "summary": "特朗普：美聯儲是美國的頭號敵人美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
-      "detail": "特朗普：美聯儲是美國的頭號敵人美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "time": "2026-12-28 11:21 HKT",
+      "title": "特朗普稱聯儲局是美國「最危險的敵人」美股 US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
+      "summary": "特朗普稱聯儲局是美國「最危險的敵人」美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "detail": "特朗普稱聯儲局是美國「最危險的敵人」美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
@@ -287,10 +287,10 @@
       "impactType": "warn",
       "sentiment": "宏觀利率主導",
       "sentDir": "up",
-      "time": "2026-12-28 06:45 HKT",
-      "title": "市場本周注視聯儲局公布議息會議紀要 及內地企業營運情況 - TVB",
-      "summary": "市場本周注視聯儲局公布議息會議紀要 及內地企業營運情況 TVB",
-      "detail": "市場本周注視聯儲局公布議息會議紀要 及內地企業營運情況 TVB",
+      "time": "2026-12-28 09:43 HKT",
+      "title": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄 - Now 財經",
+      "summary": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄 Now 財經",
+      "detail": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄 Now 財經",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
@@ -302,10 +302,10 @@
       "impactType": "warn",
       "sentiment": "宏觀利率主導",
       "sentDir": "up",
-      "time": "2026-12-28 07:16 HKT",
-      "title": "聯儲局本周發布12月議息會議紀錄 - Now 新聞",
-      "summary": "聯儲局本周發布12月議息會議紀錄 Now 新聞",
-      "detail": "聯儲局本周發布12月議息會議紀錄 Now 新聞",
+      "time": "2026-12-28 11:19 HKT",
+      "title": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人 - 香港01",
+      "summary": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人 香港01",
+      "detail": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人 香港01",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
@@ -327,6 +327,21 @@
     },
     {
       "id": "rss-6",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "down",
+      "time": "2026-12-28 10:26 HKT",
+      "title": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報 - 香港經濟日報HKET",
+      "summary": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報 香港經濟日報HKET",
+      "detail": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報 香港經濟日報HKET",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-7",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -341,37 +356,37 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-7",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-27 04:28 HKT",
-      "title": "分析師對美股後市看法- 投資理財 - 香港文匯報",
-      "summary": "分析師對美股後市看法- 投資理財 香港文匯報",
-      "detail": "分析師對美股後市看法- 投資理財 香港文匯報",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
       "id": "rss-8",
-      "category": "美股焦點",
+      "category": "聯儲局與債息",
       "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "down",
-      "time": "2026-12-28 06:00 HKT",
-      "title": "2026財經回顧｜美股虎頭蛇尾險倒跌 比特幣瀉4成最傷 專家撐AI泡沫未爆 - 星島頭條",
-      "summary": "2026財經回顧｜美股虎頭蛇尾險倒跌 比特幣瀉4成最傷 專家撐AI泡沫未爆 星島頭條",
-      "detail": "2026財經回顧｜美股虎頭蛇尾險倒跌 比特幣瀉4成最傷 專家撐AI泡沫未爆 星島頭條",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-28 06:45 HKT",
+      "title": "特朗普指聯儲局為美國最大最危險頭號敵人 - TVB",
+      "summary": "特朗普指聯儲局為美國最大最危險頭號敵人 TVB",
+      "detail": "特朗普指聯儲局為美國最大最危險頭號敵人 TVB",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-9",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-28 10:29 HKT",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "detail": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "CNBC Markets",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-10",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -386,7 +401,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-10",
+      "id": "rss-11",
       "category": "聯儲局與債息",
       "impact": "高衝擊",
       "impactType": "warn",
@@ -401,7 +416,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-11",
+      "id": "rss-12",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -411,21 +426,6 @@
       "title": "Christmas tree indicator points to cautious consumer spending",
       "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
       "detail": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "CNBC Markets",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-12",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-22 05:05 HKT",
-      "title": "Capital One to buy Cars.com for about $993 million",
-      "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-      "detail": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "CNBC Markets",
       "tickers": "MACRO · US"
