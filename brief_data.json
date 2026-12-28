@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28 17:53 HKT",
+  "updatedAt": "2026-12-28 20:50 HKT",
   "usSessionDate": "2026-12-28",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-28 17:53 HKT）：標普 500 報 7,430.93（+0.71%）、道指報 50,539.15（+0.86%）、納指報 25,187.15（+0.63%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-28 20:50 HKT）：標普 500 報 7,430.93（+0.71%）、道指報 50,539.15（+0.86%）、納指報 25,187.15（+0.63%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -57,9 +57,9 @@
     {
       "symbol": "VIX",
       "name": "VIX 恐慌指數",
-      "price": "17.20",
-      "change": "+2.38",
-      "pct": "+16.06%",
+      "price": "17.23",
+      "change": "+2.41",
+      "pct": "+16.26%",
       "dir": "up",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": true
@@ -111,10 +111,10 @@
     },
     {
       "name": "歐洲 STOXX 600",
-      "price": "659.05",
-      "pct": "+0.30%",
+      "price": "659.45",
+      "pct": "+0.36%",
       "dir": "up",
-      "note": "+1.98 點"
+      "note": "+2.38 點"
     }
   ],
   "gainers": [
@@ -194,57 +194,57 @@
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.38",
-      "pct": "+0.30%",
+      "level": "106.45",
+      "pct": "+0.37%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0686",
-      "pct": "+0.11%",
+      "level": "1.0676",
+      "pct": "+0.01%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "162.87",
-      "pct": "+0.65%",
+      "level": "162.66",
+      "pct": "+0.53%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,614.20",
-      "pct": "-0.89%",
+      "level": "$3,603.30",
+      "pct": "-1.19%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$41.90",
-      "pct": "-1.25%",
+      "level": "$41.75",
+      "pct": "-1.59%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
       "level": "$5.47",
-      "pct": "+0.24%",
+      "pct": "+0.20%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$81.24",
-      "pct": "+0.38%",
-      "dir": "up",
+      "level": "$80.88",
+      "pct": "-0.06%",
+      "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$88.64",
-      "pct": "-2.38%",
+      "level": "$88.30",
+      "pct": "-2.75%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -252,6 +252,21 @@
   "news": [
     {
       "id": "rss-1",
+      "category": "科技與晶片",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "留意板塊波動",
+      "sentDir": "up",
+      "time": "2026-12-28 19:15 HKT",
+      "title": "美國股市投資者本周聚焦聯儲局會議紀錄及中國對特朗普默許晶片限制措施的回應 - AASTOCKS.com",
+      "summary": "美國股市投資者本周聚焦聯儲局會議紀錄及中國對特朗普默許晶片限制措施的回應 AASTOCKS.com",
+      "detail": "美國股市投資者本周聚焦聯儲局會議紀錄及中國對特朗普默許晶片限制措施的回應 AASTOCKS.com",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-2",
       "category": "聯儲局與債息",
       "impact": "高衝擊",
       "impactType": "warn",
@@ -266,22 +281,22 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-2",
-      "category": "聯儲局與債息",
+      "id": "rss-3",
+      "category": "美股焦點",
       "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-28 11:21 HKT",
-      "title": "特朗普稱聯儲局是美國「最危險的敵人」美股 US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
-      "summary": "特朗普稱聯儲局是美國「最危險的敵人」美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
-      "detail": "特朗普稱聯儲局是美國「最危險的敵人」美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "time": "2026-12-28 18:45 HKT",
+      "title": "【01智勝投資講座 - 開局篇】2027最新港美股布局、ETF及輪證攻防 - 香港01",
+      "summary": "【01智勝投資講座 - 開局篇】2027最新港美股布局、ETF及輪證攻防 香港01",
+      "detail": "【01智勝投資講座 - 開局篇】2027最新港美股布局、ETF及輪證攻防 香港01",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-3",
+      "id": "rss-4",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -296,61 +311,46 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-4",
-      "category": "聯儲局與債息",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "up",
-      "time": "2026-12-28 11:19 HKT",
-      "title": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人 - 香港01",
-      "summary": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人 香港01",
-      "detail": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人 香港01",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
       "id": "rss-5",
-      "category": "聯儲局與債息",
+      "category": "美股焦點",
       "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "up",
-      "time": "2026-12-28 10:32 HKT",
-      "title": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄 - Now 新聞",
-      "summary": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄 Now 新聞",
-      "detail": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄 Now 新聞",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "down",
+      "time": "2026-12-28 16:58 HKT",
+      "title": "【美股期貨】特朗普稱美軍對古巴發動精準打擊 道指期貨跌129點、納指期貨跌1.2%（不斷更新） - 香港經濟日報HKET",
+      "summary": "【美股期貨】特朗普稱美軍對古巴發動精準打擊 道指期貨跌129點、納指期貨跌1.2%（不斷更新） 香港經濟日報HKET",
+      "detail": "【美股期貨】特朗普稱美軍對古巴發動精準打擊 道指期貨跌129點、納指期貨跌1.2%（不斷更新） 香港經濟日報HKET",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-6",
-      "category": "聯儲局與債息",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
+      "category": "亞太與港股",
+      "impact": "中衝擊",
+      "impactType": "soft",
+      "sentiment": "亞太資金動向",
       "sentDir": "up",
-      "time": "2026-12-28 15:08 HKT",
-      "title": "聯儲局加息預期升溫、美元走強，金價承壓下滑 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
-      "summary": "聯儲局加息預期升溫、美元走強，金價承壓下滑 作者 Investing.com Investing.com 香港 - 股市報價& 財經新聞",
-      "detail": "聯儲局加息預期升溫、美元走強，金價承壓下滑 作者 Investing.com Investing.com 香港 - 股市報價& 財經新聞",
+      "time": "2026-12-28 20:06 HKT",
+      "title": "美股標普500平均ROE達20% 大幅領先日本與歐洲企業 - Yahoo股市",
+      "summary": "美股標普500平均ROE達20% 大幅領先日本與歐洲企業 Yahoo股市",
+      "detail": "美股標普500平均ROE達20% 大幅領先日本與歐洲企業 Yahoo股市",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-7",
-      "category": "聯儲局與債息",
+      "category": "科技與晶片",
       "impact": "高衝擊",
       "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "down",
-      "time": "2026-12-28 10:26 HKT",
-      "title": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報 - 香港經濟日報HKET",
-      "summary": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報 香港經濟日報HKET",
-      "detail": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報 香港經濟日報HKET",
+      "sentiment": "留意板塊波動",
+      "sentDir": "up",
+      "time": "2026-12-28 19:15 HKT",
+      "title": "美國股市投資者本周聚焦聯儲局會議紀錄及中國對特朗普默許晶片限制措施的回應財經新聞Financial News - AASTOCKS.com",
+      "summary": "美國股市投資者本周聚焦聯儲局會議紀錄及中國對特朗普默許晶片限制措施的回應財經新聞Financial News AASTOCKS.com",
+      "detail": "美國股市投資者本周聚焦聯儲局會議紀錄及中國對特朗普默許晶片限制措施的回應財經新聞Financial News AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
@@ -362,10 +362,10 @@
       "impactType": "soft",
       "sentiment": "焦點市況",
       "sentDir": "down",
-      "time": "2026-12-28 16:42 HKT",
-      "title": "古巴遇襲兼出口管制法案即將生效 納指期貨跌逾350點 韓股跌2% 越南股市整合VNI跌1.3% - AASTOCKS.com",
-      "summary": "古巴遇襲兼出口管制法案即將生效 納指期貨跌逾350點 韓股跌2% 越南股市整合VNI跌1.3% AASTOCKS.com",
-      "detail": "古巴遇襲兼出口管制法案即將生效 納指期貨跌逾350點 韓股跌2% 越南股市整合VNI跌1.3% AASTOCKS.com",
+      "time": "2026-12-28 20:02 HKT",
+      "title": "美股前瞻 | 三大股指期貨齊跌 美軍打擊古巴引發避險 OpenAI被曝營收增速已放緩 - AASTOCKS.com",
+      "summary": "美股前瞻 | 三大股指期貨齊跌 美軍打擊古巴引發避險 OpenAI被曝營收增速已放緩 AASTOCKS.com",
+      "detail": "美股前瞻 | 三大股指期貨齊跌 美軍打擊古巴引發避險 OpenAI被曝營收增速已放緩 AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
