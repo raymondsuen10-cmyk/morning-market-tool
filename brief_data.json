@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28 15:12 HKT",
+  "updatedAt": "2026-12-28 17:53 HKT",
   "usSessionDate": "2026-12-28",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-28 15:12 HKT）：標普 500 報 7,430.93（+0.71%）、道指報 50,539.15（+0.86%）、納指報 25,187.15（+0.63%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-28 17:53 HKT）：標普 500 報 7,430.93（+0.71%）、道指報 50,539.15（+0.86%）、納指報 25,187.15（+0.63%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -57,10 +57,10 @@
     {
       "symbol": "VIX",
       "name": "VIX 恐慌指數",
-      "price": "14.82",
-      "change": "-0.86",
-      "pct": "-5.48%",
-      "dir": "down",
+      "price": "17.20",
+      "change": "+2.38",
+      "pct": "+16.06%",
+      "dir": "up",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": true
     }
@@ -90,10 +90,10 @@
   "asiaIndices": [
     {
       "name": "恒生指數 HSI",
-      "price": "22,428.67",
-      "pct": "-1.18%",
+      "price": "22,383.55",
+      "pct": "-1.38%",
       "dir": "down",
-      "note": "-268.74 點"
+      "note": "-313.86 點"
     },
     {
       "name": "日經 225",
@@ -111,10 +111,10 @@
     },
     {
       "name": "歐洲 STOXX 600",
-      "price": "658.61",
-      "pct": "+0.23%",
+      "price": "659.05",
+      "pct": "+0.30%",
       "dir": "up",
-      "note": "+1.54 點"
+      "note": "+1.98 點"
     }
   ],
   "gainers": [
@@ -194,57 +194,57 @@
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.29",
-      "pct": "+0.21%",
+      "level": "106.38",
+      "pct": "+0.30%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0687",
-      "pct": "+0.12%",
+      "level": "1.0686",
+      "pct": "+0.11%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "162.44",
-      "pct": "+0.39%",
+      "level": "162.87",
+      "pct": "+0.65%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,617.60",
-      "pct": "-0.80%",
+      "level": "$3,614.20",
+      "pct": "-0.89%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$42.13",
-      "pct": "-0.69%",
+      "level": "$41.90",
+      "pct": "-1.25%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.48",
-      "pct": "+0.51%",
+      "level": "$5.47",
+      "pct": "+0.24%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$81.11",
-      "pct": "+0.22%",
+      "level": "$81.24",
+      "pct": "+0.38%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$88.41",
-      "pct": "-2.63%",
+      "level": "$88.64",
+      "pct": "-2.38%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -282,36 +282,6 @@
     },
     {
       "id": "rss-3",
-      "category": "聯儲局與債息",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "up",
-      "time": "2026-12-28 11:19 HKT",
-      "title": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人 - 香港01",
-      "summary": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人 香港01",
-      "detail": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人 香港01",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-4",
-      "category": "聯儲局與債息",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "up",
-      "time": "2026-12-28 09:43 HKT",
-      "title": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄 - Now 財經",
-      "summary": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄 Now 財經",
-      "detail": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄 Now 財經",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-5",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -326,16 +296,46 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-6",
-      "category": "美股焦點",
+      "id": "rss-4",
+      "category": "聯儲局與債息",
       "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "down",
-      "time": "2026-12-28 15:03 HKT",
-      "title": "【美股期貨】美期向下 道指期貨跌63點 納指期貨跌0.8%（不斷更新） - 香港經濟日報HKET",
-      "summary": "【美股期貨】美期向下 道指期貨跌63點 納指期貨跌0.8%（不斷更新） 香港經濟日報HKET",
-      "detail": "【美股期貨】美期向下 道指期貨跌63點 納指期貨跌0.8%（不斷更新） 香港經濟日報HKET",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-28 11:19 HKT",
+      "title": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人 - 香港01",
+      "summary": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人 香港01",
+      "detail": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人 香港01",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-5",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-28 10:32 HKT",
+      "title": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄 - Now 新聞",
+      "summary": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄 Now 新聞",
+      "detail": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄 Now 新聞",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-6",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-28 15:08 HKT",
+      "title": "聯儲局加息預期升溫、美元走強，金價承壓下滑 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+      "summary": "聯儲局加息預期升溫、美元走強，金價承壓下滑 作者 Investing.com Investing.com 香港 - 股市報價& 財經新聞",
+      "detail": "聯儲局加息預期升溫、美元走強，金價承壓下滑 作者 Investing.com Investing.com 香港 - 股市報價& 財經新聞",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
@@ -346,26 +346,26 @@
       "impact": "高衝擊",
       "impactType": "warn",
       "sentiment": "宏觀利率主導",
-      "sentDir": "up",
-      "time": "2026-12-28 06:24 HKT",
-      "title": "《美債》美國債市25日因耶誕節休市一天 - 頭條新聞 - 新聞 - MoneyDJ理財網",
-      "summary": "《美債》美國債市25日因耶誕節休市一天 - 頭條新聞 - 新聞 MoneyDJ理財網",
-      "detail": "《美債》美國債市25日因耶誕節休市一天 - 頭條新聞 - 新聞 MoneyDJ理財網",
+      "sentDir": "down",
+      "time": "2026-12-28 10:26 HKT",
+      "title": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報 - 香港經濟日報HKET",
+      "summary": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報 香港經濟日報HKET",
+      "detail": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報 香港經濟日報HKET",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-8",
-      "category": "聯儲局與債息",
+      "category": "美股焦點",
       "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "up",
-      "time": "2026-12-28 06:45 HKT",
-      "title": "市場本周注視聯儲局公布議息會議紀要 及內地企業營運情況 - TVB",
-      "summary": "市場本周注視聯儲局公布議息會議紀要 及內地企業營運情況 TVB",
-      "detail": "市場本周注視聯儲局公布議息會議紀要 及內地企業營運情況 TVB",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "down",
+      "time": "2026-12-28 16:42 HKT",
+      "title": "古巴遇襲兼出口管制法案即將生效 納指期貨跌逾350點 韓股跌2% 越南股市整合VNI跌1.3% - AASTOCKS.com",
+      "summary": "古巴遇襲兼出口管制法案即將生效 納指期貨跌逾350點 韓股跌2% 越南股市整合VNI跌1.3% AASTOCKS.com",
+      "detail": "古巴遇襲兼出口管制法案即將生效 納指期貨跌逾350點 韓股跌2% 越南股市整合VNI跌1.3% AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
