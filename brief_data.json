@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29 09:14 HKT",
+  "updatedAt": "2026-12-29 12:57 HKT",
   "usSessionDate": "2026-12-29",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-29 09:14 HKT）：標普 500 報 7,418.97（-0.16%）、道指報 50,481.92（-0.11%）、納指報 25,090.63（-0.38%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-29 12:57 HKT）：標普 500 報 7,418.97（-0.16%）、道指報 50,481.92（-0.11%）、納指報 25,090.63（-0.38%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -90,24 +90,24 @@
   "asiaIndices": [
     {
       "name": "恒生指數 HSI",
-      "price": "22,383.55",
-      "pct": "-1.38%",
-      "dir": "down",
-      "note": "-313.86 點"
+      "price": "22,602.24",
+      "pct": "+0.98%",
+      "dir": "up",
+      "note": "+218.69 點"
     },
     {
       "name": "日經 225",
-      "price": "60,405.14",
-      "pct": "+0.27%",
+      "price": "60,512.72",
+      "pct": "+0.94%",
       "dir": "up",
-      "note": "+160.10 點"
+      "note": "+565.45 點"
     },
     {
       "name": "韓國 KOSPI",
-      "price": "5,202.07",
-      "pct": "-0.85%",
-      "dir": "down",
-      "note": "-44.36 點"
+      "price": "5,205.89",
+      "pct": "+1.30%",
+      "dir": "up",
+      "note": "+66.80 點"
     },
     {
       "name": "歐洲 STOXX 600",
@@ -194,57 +194,57 @@
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.34",
-      "pct": "+0.26%",
+      "level": "106.43",
+      "pct": "+0.03%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0677",
-      "pct": "-0.20%",
+      "level": "1.0669",
+      "pct": "-0.27%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "162.62",
-      "pct": "+0.44%",
+      "level": "162.63",
+      "pct": "+0.45%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,624.60",
-      "pct": "-0.61%",
-      "dir": "down",
+      "level": "$3,618.10",
+      "pct": "+0.42%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$42.47",
-      "pct": "+0.11%",
+      "level": "$42.67",
+      "pct": "+2.69%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.48",
-      "pct": "+0.49%",
+      "level": "$5.49",
+      "pct": "+1.74%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$80.41",
-      "pct": "-0.64%",
-      "dir": "down",
+      "level": "$80.77",
+      "pct": "+1.10%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$88.41",
-      "pct": "-2.63%",
+      "level": "$88.86",
+      "pct": "-1.43%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -252,6 +252,21 @@
   "news": [
     {
       "id": "rss-1",
+      "category": "亞太與港股",
+      "impact": "中衝擊",
+      "impactType": "soft",
+      "sentiment": "亞太資金動向",
+      "sentDir": "down",
+      "time": "2026-12-29 10:12 HKT",
+      "title": "今日我咁睇｜美軍襲古巴影響不大 美股跌幅收窄 港股料反覆上落｜小編苟豪 - Yahoo 財經",
+      "summary": "今日我咁睇｜美軍襲古巴影響不大 美股跌幅收窄 港股料反覆上落｜小編苟豪 Yahoo 財經",
+      "detail": "今日我咁睇｜美軍襲古巴影響不大 美股跌幅收窄 港股料反覆上落｜小編苟豪 Yahoo 財經",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-2",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -266,22 +281,22 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-2",
-      "category": "聯儲局與債息",
+      "id": "rss-3",
+      "category": "美股焦點",
       "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-29 08:46 HKT",
-      "title": "高盛更新2027年聯儲局息口走勢預測美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
-      "summary": "高盛更新2027年聯儲局息口走勢預測美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
-      "detail": "高盛更新2027年聯儲局息口走勢預測美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "time": "2026-12-29 11:06 HKT",
+      "title": "高盛警告：AI支出降温未必引發美國經濟衰退 美股拋售才是真正威脅 - AASTOCKS.com",
+      "summary": "高盛警告：AI支出降温未必引發美國經濟衰退 美股拋售才是真正威脅 AASTOCKS.com",
+      "detail": "高盛警告：AI支出降温未必引發美國經濟衰退 美股拋售才是真正威脅 AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-3",
+      "id": "rss-4",
       "category": "聯儲局與債息",
       "impact": "高衝擊",
       "impactType": "warn",
@@ -296,31 +311,16 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-4",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "down",
-      "time": "2026-12-29 05:01 HKT",
-      "title": "美股收盘加密概念股、半导体与存储走势分化，BTCS Inc跌超7% - TradingView",
-      "summary": "美股收盘加密概念股、半导体与存储走势分化，BTCS Inc跌超7% TradingView",
-      "detail": "美股收盘加密概念股、半导体与存储走势分化，BTCS Inc跌超7% TradingView",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
       "id": "rss-5",
-      "category": "美股焦點",
+      "category": "科技與晶片",
       "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
+      "impactType": "warn",
+      "sentiment": "留意板塊波動",
       "sentDir": "up",
-      "time": "2026-12-29 07:10 HKT",
-      "title": "美軍襲擊古巴！美股三大指數收黑、費半逆漲0.84% 台指期夜盤飆644點 - Yahoo股市",
-      "summary": "美軍襲擊古巴！美股三大指數收黑、費半逆漲0.84% 台指期夜盤飆644點 Yahoo股市",
-      "detail": "美軍襲擊古巴！美股三大指數收黑、費半逆漲0.84% 台指期夜盤飆644點 Yahoo股市",
+      "time": "2026-12-29 10:00 HKT",
+      "title": "「政治正確」的晶片禁令狂歡 為何震碎美股又惹怒盟友？｜楊華勇 - 香港01",
+      "summary": "「政治正確」的晶片禁令狂歡 為何震碎美股又惹怒盟友？｜楊華勇 香港01",
+      "detail": "「政治正確」的晶片禁令狂歡 為何震碎美股又惹怒盟友？｜楊華勇 香港01",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
@@ -342,15 +342,15 @@
     },
     {
       "id": "rss-7",
-      "category": "科技與晶片",
+      "category": "聯儲局與債息",
       "impact": "高衝擊",
       "impactType": "warn",
-      "sentiment": "留意板塊波動",
-      "sentDir": "down",
-      "time": "2026-12-29 06:15 HKT",
-      "title": "美股三項主要指數全線下跌 晶片股個別發展 - TVB",
-      "summary": "美股三項主要指數全線下跌 晶片股個別發展 TVB",
-      "detail": "美股三項主要指數全線下跌 晶片股個別發展 TVB",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-29 08:46 HKT",
+      "title": "高盛更新2027年聯儲局息口走勢預測美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
+      "summary": "高盛更新2027年聯儲局息口走勢預測美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "detail": "高盛更新2027年聯儲局息口走勢預測美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
@@ -361,11 +361,11 @@
       "impact": "高衝擊",
       "impactType": "soft",
       "sentiment": "焦點市況",
-      "sentDir": "down",
-      "time": "2026-12-28 22:38 HKT",
-      "title": "美股走勢丨美國攻打古巴 道指早段跌逾百點 - 信報網站",
-      "summary": "美股走勢丨美國攻打古巴 道指早段跌逾百點 信報網站",
-      "detail": "美股走勢丨美國攻打古巴 道指早段跌逾百點 信報網站",
+      "sentDir": "up",
+      "time": "2026-12-29 12:53 HKT",
+      "title": "美股多頭最大危機不是升息！華爾街投資老將點出關鍵 - Yahoo 財經",
+      "summary": "美股多頭最大危機不是升息！華爾街投資老將點出關鍵 Yahoo 財經",
+      "detail": "美股多頭最大危機不是升息！華爾街投資老將點出關鍵 Yahoo 財經",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
