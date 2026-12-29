@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-29 15:09 HKT",
+  "updatedAt": "2026-12-29 17:47 HKT",
   "usSessionDate": "2026-12-29",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-29 15:09 HKT）：標普 500 報 7,418.97（-0.16%）、道指報 50,481.92（-0.11%）、納指報 25,090.63（-0.38%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-29 17:47 HKT）：標普 500 報 7,418.97（-0.16%）、道指報 50,481.92（-0.11%）、納指報 25,090.63（-0.38%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -57,9 +57,9 @@
     {
       "symbol": "VIX",
       "name": "VIX 恐慌指數",
-      "price": "15.43",
-      "change": "+0.61",
-      "pct": "+4.12%",
+      "price": "15.80",
+      "change": "+0.37",
+      "pct": "+2.40%",
       "dir": "up",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": true
@@ -90,10 +90,10 @@
   "asiaIndices": [
     {
       "name": "恒生指數 HSI",
-      "price": "22,569.01",
-      "pct": "+0.83%",
+      "price": "22,496.09",
+      "pct": "+0.50%",
       "dir": "up",
-      "note": "+185.46 點"
+      "note": "+112.54 點"
     },
     {
       "name": "日經 225",
@@ -111,10 +111,10 @@
     },
     {
       "name": "歐洲 STOXX 600",
-      "price": "661.52",
-      "pct": "+0.68%",
+      "price": "662.73",
+      "pct": "+0.18%",
       "dir": "up",
-      "note": "+4.45 點"
+      "note": "+1.21 點"
     }
   ],
   "gainers": [
@@ -194,57 +194,57 @@
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.46",
-      "pct": "+0.06%",
-      "dir": "up",
+      "level": "106.37",
+      "pct": "-0.03%",
+      "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0671",
-      "pct": "-0.26%",
+      "level": "1.0670",
+      "pct": "-0.27%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "162.68",
-      "pct": "+0.48%",
+      "level": "162.73",
+      "pct": "+0.51%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,628.00",
-      "pct": "+0.69%",
+      "level": "$3,623.20",
+      "pct": "+0.56%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$42.69",
-      "pct": "+2.74%",
+      "level": "$42.85",
+      "pct": "+3.12%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.48",
-      "pct": "+1.61%",
+      "level": "$5.49",
+      "pct": "+1.82%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$80.64",
-      "pct": "+0.94%",
+      "level": "$80.99",
+      "pct": "+1.38%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$88.56",
-      "pct": "-1.76%",
+      "level": "$88.96",
+      "pct": "-1.32%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -252,36 +252,21 @@
   "news": [
     {
       "id": "rss-1",
-      "category": "亞太與港股",
-      "impact": "中衝擊",
+      "category": "美股焦點",
+      "impact": "高衝擊",
       "impactType": "soft",
-      "sentiment": "亞太資金動向",
-      "sentDir": "down",
-      "time": "2026-12-29 10:12 HKT",
-      "title": "今日我咁睇｜美軍襲古巴影響不大 美股跌幅收窄 港股料反覆上落｜小編苟豪 - Yahoo 財經",
-      "summary": "今日我咁睇｜美軍襲古巴影響不大 美股跌幅收窄 港股料反覆上落｜小編苟豪 Yahoo 財經",
-      "detail": "今日我咁睇｜美軍襲古巴影響不大 美股跌幅收窄 港股料反覆上落｜小編苟豪 Yahoo 財經",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-29 17:20 HKT",
+      "title": "美股異動｜偉創力盤前漲2.5% 分拆公司Axiom納入標普500指數 - AASTOCKS.com",
+      "summary": "美股異動｜偉創力盤前漲2.5% 分拆公司Axiom納入標普500指數 AASTOCKS.com",
+      "detail": "美股異動｜偉創力盤前漲2.5% 分拆公司Axiom納入標普500指數 AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-2",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-29 11:06 HKT",
-      "title": "高盛警告：AI支出降温未必引發美國經濟衰退 美股拋售才是真正威脅 - AASTOCKS.com",
-      "summary": "高盛警告：AI支出降温未必引發美國經濟衰退 美股拋售才是真正威脅 AASTOCKS.com",
-      "detail": "高盛警告：AI支出降温未必引發美國經濟衰退 美股拋售才是真正威脅 AASTOCKS.com",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-3",
       "category": "聯儲局與債息",
       "impact": "高衝擊",
       "impactType": "warn",
@@ -296,7 +281,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-4",
+      "id": "rss-3",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -306,6 +291,21 @@
       "title": "道指低收57點 納指跌近0.4% 地緣政局不穩 - 香港電台新聞網",
       "summary": "道指低收57點 納指跌近0.4% 地緣政局不穩 香港電台新聞網",
       "detail": "道指低收57點 納指跌近0.4% 地緣政局不穩 香港電台新聞網",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-4",
+      "category": "亞太與港股",
+      "impact": "中衝擊",
+      "impactType": "soft",
+      "sentiment": "亞太資金動向",
+      "sentDir": "down",
+      "time": "2026-12-29 10:12 HKT",
+      "title": "今日我咁睇｜美軍襲古巴影響不大 美股跌幅收窄 港股料反覆上落｜小編苟豪 - Yahoo 財經",
+      "summary": "今日我咁睇｜美軍襲古巴影響不大 美股跌幅收窄 港股料反覆上落｜小編苟豪 Yahoo 財經",
+      "detail": "今日我咁睇｜美軍襲古巴影響不大 美股跌幅收窄 港股料反覆上落｜小編苟豪 Yahoo 財經",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
@@ -327,30 +327,30 @@
     },
     {
       "id": "rss-6",
-      "category": "科技與晶片",
+      "category": "美股焦點",
       "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "留意板塊波動",
-      "sentDir": "down",
-      "time": "2026-12-29 08:30 HKT",
-      "title": "美股盤後｜地緣政治、晶片科技管制雙重干擾，美股四大指數漲跌互見1229｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "summary": "美股盤後｜地緣政治、晶片科技管制雙重干擾，美股四大指數漲跌互見1229｜豐雲學堂2026 年 12 月 永豐金證券",
-      "detail": "美股盤後｜地緣政治、晶片科技管制雙重干擾，美股四大指數漲跌互見1229｜豐雲學堂2026 年 12 月 永豐金證券",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-29 16:20 HKT",
+      "title": "富達觀點｜不只美股、不只股債，打造新一代多元資產配置 - 鉅亨買基金",
+      "summary": "富達觀點｜不只美股、不只股債，打造新一代多元資產配置 鉅亨買基金",
+      "detail": "富達觀點｜不只美股、不只股債，打造新一代多元資產配置 鉅亨買基金",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-7",
-      "category": "聯儲局與債息",
+      "category": "美股焦點",
       "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-29 08:46 HKT",
-      "title": "高盛更新2027年聯儲局息口走勢預測美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
-      "summary": "高盛更新2027年聯儲局息口走勢預測美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
-      "detail": "高盛更新2027年聯儲局息口走勢預測美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "time": "2026-12-29 17:35 HKT",
+      "title": "美股異動丨CoreWeave盤前續漲超1%美股 US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
+      "summary": "美股異動丨CoreWeave盤前續漲超1%美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "detail": "美股異動丨CoreWeave盤前續漲超1%美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
@@ -361,11 +361,11 @@
       "impact": "高衝擊",
       "impactType": "soft",
       "sentiment": "焦點市況",
-      "sentDir": "down",
-      "time": "2026-12-28 22:51 HKT",
-      "title": "納指及標指初段跌近1%或以上 市場憂慮地緣政局及AI行業前景 - 香港電台新聞網",
-      "summary": "納指及標指初段跌近1%或以上 市場憂慮地緣政局及AI行業前景 香港電台新聞網",
-      "detail": "納指及標指初段跌近1%或以上 市場憂慮地緣政局及AI行業前景 香港電台新聞網",
+      "sentDir": "up",
+      "time": "2026-12-29 09:01 HKT",
+      "title": "空襲古巴沒嚇趴美股！華爾街緊盯這四大風險 耶誕行情反彈恐面臨大考 - Yahoo 財經",
+      "summary": "空襲古巴沒嚇趴美股！華爾街緊盯這四大風險 耶誕行情反彈恐面臨大考 Yahoo 財經",
+      "detail": "空襲古巴沒嚇趴美股！華爾街緊盯這四大風險 耶誕行情反彈恐面臨大考 Yahoo 財經",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
