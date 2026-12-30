@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30 05:35 HKT",
+  "updatedAt": "2026-12-30 08:45 HKT",
   "usSessionDate": "2026-12-30",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2026-12-30 05:35 HKT）：標普 500 報 7,393.40（-0.34%）、道指報 50,455.94（-0.05%）、納指報 24,936.33（-0.61%）。共整理 8 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2026-12-30 08:45 HKT）：標普 500 報 7,393.40（-0.34%）、道指報 50,455.94（-0.05%）、納指報 24,936.33（-0.61%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -97,17 +97,17 @@
     },
     {
       "name": "日經 225",
-      "price": "60,755.81",
-      "pct": "+1.35%",
+      "price": "60,625.42",
+      "pct": "+1.13%",
       "dir": "up",
-      "note": "+808.54 點"
+      "note": "+678.15 點"
     },
     {
       "name": "韓國 KOSPI",
-      "price": "5,238.44",
-      "pct": "+1.93%",
+      "price": "5,156.15",
+      "pct": "+0.33%",
       "dir": "up",
-      "note": "+99.35 點"
+      "note": "+17.06 點"
     },
     {
       "name": "歐洲 STOXX 600",
@@ -158,57 +158,57 @@
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "106.79",
-      "pct": "+0.36%",
+      "level": "106.77",
+      "pct": "+0.35%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0629",
-      "pct": "-0.65%",
+      "level": "1.0633",
+      "pct": "-0.40%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "162.74",
-      "pct": "+0.51%",
+      "level": "162.73",
+      "pct": "+0.09%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,552.70",
-      "pct": "-1.40%",
+      "level": "$3,556.30",
+      "pct": "-1.30%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$41.30",
-      "pct": "-0.60%",
+      "level": "$41.36",
+      "pct": "-0.46%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$5.43",
-      "pct": "+0.69%",
+      "level": "$5.42",
+      "pct": "+0.55%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$78.74",
-      "pct": "-1.44%",
+      "level": "$78.68",
+      "pct": "-1.51%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$86.85",
-      "pct": "-3.66%",
+      "level": "$86.93",
+      "pct": "-3.57%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     }
@@ -216,6 +216,126 @@
   "news": [
     {
       "id": "rss-1",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-29 22:59 HKT",
+      "title": "美股初段變動不大 - 香港電台新聞網",
+      "summary": "美股初段變動不大 香港電台新聞網",
+      "detail": "美股初段變動不大 香港電台新聞網",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-2",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "up",
+      "time": "2026-12-29 23:19 HKT",
+      "title": "美股走勢丨債息上升 美股靠穩 - 信報網站",
+      "summary": "美股走勢丨債息上升 美股靠穩 信報網站",
+      "detail": "美股走勢丨債息上升 美股靠穩 信報網站",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-3",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-30 06:14 HKT",
+      "title": "AI交易疑慮再起！美股四大指數全收黑 費半重挫近2% - Yahoo股市",
+      "summary": "AI交易疑慮再起！美股四大指數全收黑 費半重挫近2% Yahoo股市",
+      "detail": "AI交易疑慮再起！美股四大指數全收黑 費半重挫近2% Yahoo股市",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-4",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2026-12-30 05:56 HKT",
+      "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4% - 鉅亨網",
+      "summary": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4% 鉅亨網",
+      "detail": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4% 鉅亨網",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-5",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "down",
+      "time": "2026-12-30 05:55 HKT",
+      "title": "更新：Google遭網絡攻擊後Alphabet股價下跌美股連跌第二日財經新聞Financial News - AASTOCKS.com",
+      "summary": "更新：Google遭網絡攻擊後Alphabet股價下跌美股連跌第二日財經新聞Financial News AASTOCKS.com",
+      "detail": "更新：Google遭網絡攻擊後Alphabet股價下跌美股連跌第二日財經新聞Financial News AASTOCKS.com",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-6",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "down",
+      "time": "2026-12-30 06:39 HKT",
+      "title": "美國長債孳息率上升 美股三大指數連跌第二日 - TVB",
+      "summary": "美國長債孳息率上升 美股三大指數連跌第二日 TVB",
+      "detail": "美國長債孳息率上升 美股三大指數連跌第二日 TVB",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-7",
+      "category": "亞太與港股",
+      "impact": "中衝擊",
+      "impactType": "soft",
+      "sentiment": "亞太資金動向",
+      "sentDir": "up",
+      "time": "2026-12-30 06:06 HKT",
+      "title": "中國報復之憂壓制美股 標普500指數形成「死亡交叉」 - Yahoo 財經",
+      "summary": "中國報復之憂壓制美股 標普500指數形成「死亡交叉」 Yahoo 財經",
+      "detail": "中國報復之憂壓制美股 標普500指數形成「死亡交叉」 Yahoo 財經",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-8",
+      "category": "聯儲局與債息",
+      "impact": "高衝擊",
+      "impactType": "warn",
+      "sentiment": "宏觀利率主導",
+      "sentDir": "down",
+      "time": "2026-12-30 07:16 HKT",
+      "title": "金價跌逾1% 受美元及美債息上升影響 - 香港電台新聞網",
+      "summary": "金價跌逾1% 受美元及美債息上升影響 香港電台新聞網",
+      "detail": "金價跌逾1% 受美元及美債息上升影響 香港電台新聞網",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-9",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -230,7 +350,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-2",
+      "id": "rss-10",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -245,7 +365,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-3",
+      "id": "rss-11",
       "category": "聯儲局與債息",
       "impact": "高衝擊",
       "impactType": "warn",
@@ -260,7 +380,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-4",
+      "id": "rss-12",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
@@ -270,66 +390,6 @@
       "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
       "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
       "detail": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "CNBC Markets",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-5",
-      "category": "聯儲局與債息",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "up",
-      "time": "2026-12-22 13:53 HKT",
-      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-      "detail": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "CNBC Markets",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-6",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-22 23:27 HKT",
-      "title": "Christmas tree indicator points to cautious consumer spending",
-      "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-      "detail": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "CNBC Markets",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-7",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-22 05:05 HKT",
-      "title": "Capital One to buy Cars.com for about $993 million",
-      "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-      "detail": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "CNBC Markets",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-8",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-19 12:28 HKT",
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-      "detail": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "CNBC Markets",
       "tickers": "MACRO · US"
