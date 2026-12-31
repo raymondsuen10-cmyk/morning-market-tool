@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-01 02:40 HKT",
+  "updatedAt": "2027-01-01 05:30 HKT",
   "usSessionDate": "2027-01-01",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2027-01-01 02:40 HKT）：標普 500 報 7,243.61（-1.20%）、道指報 49,392.77（-1.14%）、納指報 24,386.01（-1.39%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2027-01-01 05:30 HKT）：標普 500 報 7,265.61（-0.90%）、道指報 49,520.78（-0.88%）、納指報 24,493.17（-0.96%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
       "name": "標普 500",
-      "price": "7,243.61",
-      "change": "-87.83",
-      "pct": "-1.20%",
+      "price": "7,265.61",
+      "change": "-65.83",
+      "pct": "-0.90%",
       "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
@@ -17,9 +17,9 @@
     {
       "symbol": "DJI",
       "name": "道瓊斯指數",
-      "price": "49,392.77",
-      "change": "-569.74",
-      "pct": "-1.14%",
+      "price": "49,520.78",
+      "change": "-441.73",
+      "pct": "-0.88%",
       "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
@@ -27,9 +27,9 @@
     {
       "symbol": "IXIC",
       "name": "納斯達克綜合",
-      "price": "24,386.01",
-      "change": "-343.81",
-      "pct": "-1.39%",
+      "price": "24,493.17",
+      "change": "-236.65",
+      "pct": "-0.96%",
       "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
@@ -37,9 +37,9 @@
     {
       "symbol": "RUT",
       "name": "羅素 2000",
-      "price": "2,604.04",
-      "change": "-41.14",
-      "pct": "-1.56%",
+      "price": "2,621.44",
+      "change": "-23.74",
+      "pct": "-0.90%",
       "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
@@ -47,9 +47,9 @@
     {
       "symbol": "SOX",
       "name": "費城半導體",
-      "price": "9,302.64",
-      "change": "-188.71",
-      "pct": "-1.99%",
+      "price": "9,339.92",
+      "change": "-151.43",
+      "pct": "-1.60%",
       "dir": "down",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": false
@@ -57,9 +57,9 @@
     {
       "symbol": "VIX",
       "name": "VIX 恐慌指數",
-      "price": "19.03",
-      "change": "+2.21",
-      "pct": "+13.14%",
+      "price": "17.69",
+      "change": "+0.87",
+      "pct": "+5.17%",
       "dir": "up",
       "note": "即時抓自 Yahoo Finance",
       "invertGood": true
@@ -79,11 +79,11 @@
     {
       "tenor": "10Y",
       "value": 5.2,
-      "delta": "+15"
+      "delta": "+14"
     },
     {
       "tenor": "30Y",
-      "value": 5.59,
+      "value": 5.58,
       "delta": "+11"
     }
   ],
@@ -117,99 +117,114 @@
       "note": "-0.36 點"
     }
   ],
-  "gainers": [],
+  "gainers": [
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "price": "$389.99",
+      "pct": "+0.63%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix",
+      "price": "$62.34",
+      "pct": "+0.10%",
+      "reason": "Yahoo Finance 單日變動"
+    }
+  ],
   "losers": [
     {
       "ticker": "LRCX",
       "name": "科林研發 LRCX",
-      "price": "$171.40",
-      "pct": "-2.53%",
+      "price": "$172.29",
+      "pct": "-2.02%",
+      "reason": "Yahoo Finance 單日變動"
+    },
+    {
+      "ticker": "AVGO",
+      "name": "博通 Broadcom",
+      "price": "$386.85",
+      "pct": "-1.74%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
       "ticker": "AMAT",
       "name": "應用材料 AMAT",
-      "price": "$284.88",
-      "pct": "-2.15%",
+      "price": "$286.24",
+      "pct": "-1.68%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
       "ticker": "AMD",
       "name": "AMD",
-      "price": "$463.02",
-      "pct": "-2.12%",
-      "reason": "Yahoo Finance 單日變動"
-    },
-    {
-      "ticker": "QCOM",
-      "name": "高通 Qualcomm",
-      "price": "$157.33",
-      "pct": "-1.90%",
+      "price": "$466.37",
+      "pct": "-1.41%",
       "reason": "Yahoo Finance 單日變動"
     },
     {
       "ticker": "NVDA",
       "name": "Nvidia",
-      "price": "$134.46",
-      "pct": "-1.62%",
+      "price": "$134.85",
+      "pct": "-1.33%",
       "reason": "Yahoo Finance 單日變動"
     }
   ],
   "crossAssets": [
     {
       "name": "美元指數 (DXY)",
-      "level": "107.46",
-      "pct": "+0.43%",
+      "level": "107.48",
+      "pct": "+0.45%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "歐元 / 美元",
-      "level": "1.0550",
-      "pct": "-0.75%",
+      "level": "1.0543",
+      "pct": "-0.81%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "美元 / 日圓",
-      "level": "162.89",
-      "pct": "+0.10%",
+      "level": "162.97",
+      "pct": "+0.14%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期金",
-      "level": "$3,590.80",
-      "pct": "-0.34%",
+      "level": "$3,584.80",
+      "pct": "-0.51%",
       "dir": "down",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "現貨白銀",
-      "level": "$42.59",
-      "pct": "+2.48%",
+      "level": "$42.48",
+      "pct": "+2.22%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "紐約期銅",
-      "level": "$6.03",
-      "pct": "+11.76%",
+      "level": "$6.02",
+      "pct": "+11.61%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "WTI 原油",
-      "level": "$80.56",
-      "pct": "+0.84%",
+      "level": "$80.63",
+      "pct": "+0.93%",
       "dir": "up",
       "note": "Yahoo Finance 最新報價"
     },
     {
       "name": "布蘭特原油",
-      "level": "$89.49",
-      "pct": "-0.73%",
-      "dir": "down",
+      "level": "$90.16",
+      "pct": "+0.01%",
+      "dir": "up",
       "note": "Yahoo Finance 最新報價"
     }
   ],
@@ -231,30 +246,30 @@
     },
     {
       "id": "rss-2",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2026-12-31 23:00 HKT",
-      "title": "美股網絡安全概念股多數上漲，Datadog漲近4%美股 US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
-      "summary": "美股網絡安全概念股多數上漲，Datadog漲近4%美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
-      "detail": "美股網絡安全概念股多數上漲，Datadog漲近4%美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "category": "地緣與油金",
+      "impact": "中衝擊",
+      "impactType": "warn",
+      "sentiment": "商品風險溢價",
+      "sentDir": "down",
+      "time": "2027-01-01 02:35 HKT",
+      "title": "更新：特朗普據報考慮對伊朗發動攻擊美股盤中下跌油價急升美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
+      "summary": "更新：特朗普據報考慮對伊朗發動攻擊美股盤中下跌油價急升美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "detail": "更新：特朗普據報考慮對伊朗發動攻擊美股盤中下跌油價急升美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
     },
     {
       "id": "rss-3",
-      "category": "地緣與油金",
-      "impact": "中衝擊",
-      "impactType": "warn",
-      "sentiment": "商品風險溢價",
-      "sentDir": "down",
-      "time": "2026-12-31 22:48 HKT",
-      "title": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日四大指數齊跌 - 鉅亨網",
-      "summary": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日四大指數齊跌 鉅亨網",
-      "detail": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日四大指數齊跌 鉅亨網",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2027-01-01 04:20 HKT",
+      "title": "外圍表現/「美股七巨頭」分化 英偉達累挫25% - 大公文匯網",
+      "summary": "外圍表現/「美股七巨頭」分化 英偉達累挫25% 大公文匯網",
+      "detail": "外圍表現/「美股七巨頭」分化 英偉達累挫25% 大公文匯網",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
@@ -311,10 +326,10 @@
       "impactType": "soft",
       "sentiment": "焦點市況",
       "sentDir": "up",
-      "time": "2026-12-31 22:40 HKT",
-      "title": "美股銅概念股全線爆發，南方銅業漲超7%美股 US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
-      "summary": "美股銅概念股全線爆發，南方銅業漲超7%美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
-      "detail": "美股銅概念股全線爆發，南方銅業漲超7%美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "time": "2026-12-31 23:00 HKT",
+      "title": "美股網絡安全概念股多數上漲，Datadog漲近4%美股 US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
+      "summary": "美股網絡安全概念股多數上漲，Datadog漲近4%美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "detail": "美股網絡安全概念股多數上漲，Datadog漲近4%美股 US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
