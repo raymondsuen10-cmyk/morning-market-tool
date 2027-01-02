@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027-01-02 08:45 HKT",
+  "updatedAt": "2027-01-02 11:40 HKT",
   "usSessionDate": "2027-01-02",
   "sourceMode": "即時連線更新",
-  "execSummary": "自動更新（2027-01-02 08:45 HKT）：標普 500 報 7,265.61（-0.90%）、道指報 49,520.78（-0.88%）、納指報 24,493.17（-0.96%）。共整理 12 則最新國際經濟與美股焦點新聞。",
+  "execSummary": "自動更新（2027-01-02 11:40 HKT）：標普 500 報 7,265.61（-0.90%）、道指報 49,520.78（-0.88%）、納指報 24,493.17（-0.96%）。共整理 12 則最新國際經濟與美股焦點新聞。",
   "usIndices": [
     {
       "symbol": "SPX",
@@ -266,6 +266,21 @@
       "impactType": "soft",
       "sentiment": "焦點市況",
       "sentDir": "up",
+      "time": "2027-01-02 10:13 HKT",
+      "title": "CNN：美國、以色列襲擊伊朗將持續3至7天美股US Stocks Quote - 外圍新聞內容Golbal News Content - AASTOCKS.com",
+      "summary": "CNN：美國、以色列襲擊伊朗將持續3至7天美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "detail": "CNN：美國、以色列襲擊伊朗將持續3至7天美股US Stocks Quote - 外圍新聞內容Golbal News Content AASTOCKS.com",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-4",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
       "time": "2027-01-01 18:35 HKT",
       "title": "預測：這3隻股票將在2027年跑贏標普500 - Yahoo 財經",
       "summary": "預測：這3隻股票將在2027年跑贏標普500 Yahoo 財經",
@@ -275,7 +290,7 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-4",
+      "id": "rss-5",
       "category": "亞太與港股",
       "impact": "中衝擊",
       "impactType": "soft",
@@ -290,7 +305,22 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-5",
+      "id": "rss-6",
+      "category": "美股焦點",
+      "impact": "高衝擊",
+      "impactType": "soft",
+      "sentiment": "焦點市況",
+      "sentDir": "up",
+      "time": "2027-01-01 04:20 HKT",
+      "title": "外圍表現/「美股七巨頭」分化英偉達累挫25% - 經濟 - 今日大公 - 今日大公",
+      "summary": "外圍表現/「美股七巨頭」分化英偉達累挫25% - 經濟 - 今日大公 今日大公",
+      "detail": "外圍表現/「美股七巨頭」分化英偉達累挫25% - 經濟 - 今日大公 今日大公",
+      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
+      "source": "Google News 財經(香港)",
+      "tickers": "MACRO · US"
+    },
+    {
+      "id": "rss-7",
       "category": "聯儲局與債息",
       "impact": "高衝擊",
       "impactType": "warn",
@@ -305,46 +335,16 @@
       "tickers": "MACRO · US"
     },
     {
-      "id": "rss-6",
-      "category": "聯儲局與債息",
-      "impact": "高衝擊",
-      "impactType": "warn",
-      "sentiment": "宏觀利率主導",
-      "sentDir": "up",
-      "time": "2027-01-01 21:04 HKT",
-      "title": "美伊衝突、AI網絡攻擊與中美科技博弈構成2027年美股三大風險，美聯儲降息空間或受限 - AASTOCKS.com",
-      "summary": "美伊衝突、AI網絡攻擊與中美科技博弈構成2027年美股三大風險，美聯儲降息空間或受限 AASTOCKS.com",
-      "detail": "美伊衝突、AI網絡攻擊與中美科技博弈構成2027年美股三大風險，美聯儲降息空間或受限 AASTOCKS.com",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
-      "id": "rss-7",
-      "category": "美股焦點",
-      "impact": "高衝擊",
-      "impactType": "soft",
-      "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2027-01-01 11:00 HKT",
-      "title": "花旗看多美股！2027標普500看8300點 AI仍是主線｜投行觀點 - 香港01",
-      "summary": "花旗看多美股！2027標普500看8300點 AI仍是主線｜投行觀點 香港01",
-      "detail": "花旗看多美股！2027標普500看8300點 AI仍是主線｜投行觀點 香港01",
-      "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
-      "source": "Google News 財經(香港)",
-      "tickers": "MACRO · US"
-    },
-    {
       "id": "rss-8",
       "category": "美股焦點",
       "impact": "高衝擊",
       "impactType": "soft",
       "sentiment": "焦點市況",
-      "sentDir": "up",
-      "time": "2027-01-02 03:00 HKT",
-      "title": "美股去年升幅遠遜2025 納指七雄表現兩極 - 星島頭條",
-      "summary": "美股去年升幅遠遜2025 納指七雄表現兩極 星島頭條",
-      "detail": "美股去年升幅遠遜2025 納指七雄表現兩極 星島頭條",
+      "sentDir": "down",
+      "time": "2027-01-01 06:26 HKT",
+      "title": "美股低收約1% - 香港電台新聞網",
+      "summary": "美股低收約1% 香港電台新聞網",
+      "detail": "美股低收約1% 香港電台新聞網",
       "marketImpact": "請點擊原新聞或配合當日美股指數及債息走勢判讀短線衝擊。",
       "source": "Google News 財經(香港)",
       "tickers": "MACRO · US"
